@@ -1,28 +1,194 @@
-# MainImage Skill
+# MainImage
 
-MainImage is an ecommerce search main-image review and planning skill for AI agents.
+MainImage 是一个给电商搜索主图用的 Agent Skill。
 
-It helps an agent diagnose or plan product listing main images with an operator mindset: product subject clarity, click reason, copy accuracy, visual hierarchy, scene support, selling-point overload, brand fit, and third-party brand compliance.
+你把主图、产品信息、详情页卖点或竞品图交给 Agent，再让它调用 `$main-image`。它会按一套固定规则判断这张图哪里能保留、哪里会影响点击、文案该怎么改、视觉应该怎么接。
 
-The first bundled specialist profile focuses on 3C/photo accessories and includes practical rules for ULANZI, JOBY, and FALCAM-style products.
+它现在最适合这类场景：
 
-## What It Does
+- 淘宝 / 天猫搜索主图评审
+- 3C、摄影配件、手机 / 相机 / 运动相机配件
+- ULANZI、JOBY、FALCAM 这类品牌的主图判断
+- 主图文案、卖点标签、场景素材、产品主体、第三方品牌合规检查
 
-- Reviews existing ecommerce search main images.
-- Plans new product main-image directions.
-- Rewrites main-image copy and selling-point badges.
-- Checks whether product benefits are true, visually supported, and not overclaimed.
-- Flags third-party brand wording risks such as missing `适用 / 适配 / 专为...设计`.
-- Produces operator-facing and designer-facing handoff notes.
+## 这个 Skill 解决什么问题
 
-## What It Is Not
+普通 Agent 经常会说：
 
-- Not a generic image critique prompt.
-- Not a landing-page, poster, or social-cover design skill.
-- Not a final image generator.
-- Not a replacement for platform legal review.
+> 突出卖点、优化构图、增强质感。
 
-## Skill Structure
+这类建议没法直接交给设计改图。
+
+MainImage 会把判断拆细：
+
+- 产品主体是不是一眼能看清
+- 搜索场景下用户为什么点这张图
+- 主文案有没有编产品利益
+- 卖点标签是不是太多
+- 模特和场景有没有帮用户理解产品
+- 小配件要不要圈选或高亮
+- 引用索尼、大疆、苹果、哈苏这类第三方品牌时，是否加了 `适用 / 适配 / 专为...设计`
+- 图里出现相机、手机、镜头但商品不卖这些东西时，要不要写“不含相机”
+
+你最后拿到的不是一段泛泛评价，而是一份能给运营和视觉继续推进的判断。
+
+## 你该怎么用
+
+在支持 Skills 的 Agent 里，先安装这个 Skill，然后开新对话。
+
+最简单的调用方式：
+
+```text
+Use $main-image to review this ecommerce search main image.
+```
+
+中文也可以：
+
+```text
+调用 $main-image，帮我评审这张淘宝搜索主图。
+```
+
+更推荐这样说：
+
+```text
+调用 $main-image，帮我评审这张优篮子搜索主图。
+
+产品：便携折叠支架
+这张图想主推：便携 + 手持/脚架两用
+请重点看：主体是否突出、文案层级、卖点标签、底部腰带安全区。
+```
+
+## 需要上传什么
+
+你不用写一份完整 Brief。资料越多，判断越准。
+
+| 任务 | 最少给什么 | 给了会更准 |
+|---|---|---|
+| 评审已有主图 | 主图图片 | 品牌、产品名、主推卖点、详情页文案、旧图、竞品图 |
+| 策划新主图 | 品牌 + 产品名 | 详情页卖点、现有素材、竞品图、运营补充 |
+| 改主图文案 | 产品事实 + 当前文案 | 图片、素材限制、希望尝试的文案方向 |
+
+如果你只上传一张图，它也能先判断图面问题，比如主体、布局、文案层级、场景是否乱。它不会假装知道产品全部卖点。
+
+如果你只说“分析一下主图”，但没传图、没说产品，它会先问你要关键资料。默认最多问 3 个问题：
+
+1. 这是哪个品牌和产品？
+2. 当前最想主推的卖点或场景是什么？
+3. 有没有详情页文案、旧主图或竞品图？
+
+## 常用提示词
+
+### 1. 快速评审一张图
+
+```text
+调用 $main-image，评审这张搜索主图。
+
+品牌：ULANZI
+产品：便携折叠支架
+目标：判断这张图能不能作为首图继续用。
+
+请输出：
+- 一句话结论
+- 哪些地方值得保留
+- 主要问题
+- 修改优先级
+- 2-3 个改图方向
+```
+
+### 2. 只给图片，让 Agent 先看
+
+```text
+调用 $main-image，先只根据这张图做主图评审。
+
+如果你不确定产品卖点，请标出来，不要硬猜。
+最后告诉我还需要补哪几个信息。
+```
+
+### 3. 做新主图策划
+
+```text
+调用 $main-image，帮我策划 3-5 个搜索主图方向。
+
+品牌：FALCAM
+产品：F38 快装配件
+详情页卖点：
+- F38 系统兼容
+- 快装切换
+- 适用于专业相机工作流
+
+请给产品判断卡、主文案、卖点标签、素材要求和视觉对接稿。
+```
+
+### 4. 只改文案
+
+```text
+调用 $main-image，帮我改这张主图的主文案和标签。
+
+品牌：ULANZI
+产品事实：
+- 折叠后很短
+- 可手持，也可当脚架
+- 适合出门拍摄
+
+不要写防抖、电影感、大片感。
+给我 3 个方向，并说明每个方向的风险。
+```
+
+## 它会怎么判断
+
+MainImage 默认只看搜索主图，不混用推荐流封面、详情页图、小红书封面那套逻辑。
+
+它的判断顺序是：
+
+1. 产品主体是否一眼清楚
+2. 用户有没有点击理由
+3. 画面是否干净，品牌感是否对
+4. 文案是否准确
+5. 文案位置和层级是否舒服
+6. 场景、模特、素材是否支撑卖点
+7. 卖点有没有堆砌
+8. 有没有合规风险
+
+它不会为了显得有用而硬挑刺。图已经可用时，它会说“整体可用”，然后只给小优化。
+
+## 输出长什么样
+
+评审一张图时，它通常会给：
+
+- 一句话结论
+- 适配判断
+- 保留项
+- 问题项，按严重程度分级
+- 修改优先级
+- 具体改法
+- 可选改图方向
+
+策划新图时，它通常会给：
+
+- 产品判断卡
+- 主图主锤筛选
+- 3-5 个可选方向
+- 推荐排序
+- 主文案和标签建议
+- 给视觉的对接稿
+
+## 安装
+
+把 Skill 文件夹复制到你的 Agent skills 目录：
+
+```bash
+cp -R skills/main-image ~/.codex/skills/main-image
+```
+
+然后开一个新对话，调用：
+
+```text
+Use $main-image to review this ecommerce search main image.
+```
+
+如果你的 Agent 平台不是 Codex，把 `skills/main-image/` 复制到它要求的 skills 目录。
+
+## 仓库结构
 
 ```text
 skills/main-image/
@@ -35,57 +201,32 @@ skills/main-image/
     └── search-main-image-rules.md
 ```
 
-`SKILL.md` stays short so agents can load it quickly. Detailed rules live in `references/` and are loaded only when needed.
+`SKILL.md` 只放调用流程。细规则放在 `references/`，Agent 需要时再读。
 
-## Installation
+## 适用边界
 
-Copy the skill folder into your agent's skills directory:
+适合：
 
-```bash
-cp -R skills/main-image ~/.codex/skills/main-image
-```
+- 电商搜索主图
+- 3C 和摄影配件
+- 主图评审、主图策划、文案改写
+- 运营给设计的改图沟通
 
-Then start a new agent session and invoke it with:
+不适合：
 
-```text
-Use $main-image to review this ecommerce search main image.
-```
+- 直接生成最终主图
+- 替代平台法务审核
+- 评审品牌海报、详情页长图、内容平台封面
+- 没有图片、产品名、卖点，还要求它直接给最终结论
 
-If your agent platform uses a different skills directory, copy `skills/main-image/` to that platform's expected location.
+## 示例
 
-## Example Prompts
+更多 prompt 见：
 
-Review an existing image:
+- `examples/review-example-ulanzi.md`
+- `examples/planning-example-falcam.md`
+- `examples/copy-rewrite-example.md`
 
-```text
-Use $main-image to review this ULANZI search main image. Focus on product prominence, copy hierarchy, selling-point badge use, and whether the scene supports the click reason.
-```
+## 许可证
 
-Plan a new image:
-
-```text
-Use $main-image to plan 3-5 search main-image directions for a FALCAM F38 quick-release accessory. Use the detail-page selling points below and explain which direction should be tried first.
-```
-
-Rewrite copy:
-
-```text
-Use $main-image to rewrite the main copy and badge copy for this product image. Give three viable directions and explain the risk of each.
-```
-
-See `examples/` for fuller sample tasks.
-
-## Design Principles
-
-1. Search main images are judged differently from recommendation covers or detail-page images.
-2. Product subject clarity is the entry ticket, not a bonus.
-3. Copy must provide a click reason, but it must not invent product benefits.
-4. A good output gives several viable directions with reasons, not one forced answer.
-5. Brand rules matter: a consumer accessory brand and a professional system-accessory brand should not use the same copy logic.
-
-## Repository Notes
-
-This repository packages the skill for sharing. The runnable skill is under `skills/main-image/`.
-
-Do not add extra documentation inside the skill folder unless the agent needs to load it. Keep user-facing GitHub docs at the repository root.
-
+当前仓库是私有仓库，还没有设置开源许可证。
