@@ -1,0 +1,4 @@
+interface:
+  display_name: "MainImage"
+  short_description: "Review and plan ecommerce search main images"
+  default_prompt: "Use $main-image to review this ecommerce search main image and suggest practical improvements."
