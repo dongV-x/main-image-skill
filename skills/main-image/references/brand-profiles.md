@@ -34,7 +34,9 @@ Layout:
 
 - upper-left copy is the default safe zone;
 - main copy can be 1-2 lines;
-- use one badge to supplement 1-2 short hard points;
+- use one brand-pink capsule/color-block badge to supplement 1-2 short hard points when useful;
+- two badge lines are acceptable only when both points matter and the layout stays clean;
+- no badge is also acceptable if the main copy and product already carry the click reason;
 - do not prefer top-center copy if it pushes the product down;
 - bottom delivery/brand belt is a real constraint. Do not judge the belt itself, but check whether product or key copy is compressed by it.
 
@@ -60,6 +62,7 @@ Rules:
 - scene can carry more weight than ULANZI if product remains visible;
 - copy can be young but not cheap;
 - badges should be more restrained, less promotional, more proof-based;
+- avoid ULANZI-style bright bottom-color labels by default on higher-priced JOBY listings, unless the brand sample or campaign style clearly supports it;
 - do not default to parameter piles;
 - avoid looking like a low-price substitute.
 
@@ -98,7 +101,7 @@ Differences from ULANZI:
 |---|---|---|
 | Main copy | more scene/click benefit | system model, compatibility, professional function can be central |
 | Click reason | scene identification | professional recognition + structure/function |
-| Badge | restrained supplement | hard info allowed if not overloaded |
+| Badge | restrained supplement | hard info allowed if not overloaded; avoid bright ULANZI-style labels by default |
 | Scene | model/scene creates user entry | mounted use, installation, grip, workflow proves use |
 | Style | consumer, young, click-attractive | professional, calm, credible, systematic |
 
@@ -130,6 +133,21 @@ FALCAM click reason order:
 3. Scene click: shooting site, device workflow, professional use scene.
 4. Pain-point click: efficiency pain point, but not low-quality mouthiness.
 
+FALCAM labels and small text:
+
+- Labels are allowed, but they must feel like hard information, not promotion.
+- Prefer 1-2 short labels; avoid 3+ labels on the first image.
+- Use restrained shapes: small radius, dark red, black, gray, or system-color accents. Avoid bright ULANZI-style capsules by default.
+- Good label content: F22/F38/F50, V2升级, 防偏转, 多螺孔, 内置挂耳孔, 真皮肩垫, 稳固锁紧.
+- Bad label content: vague prestige words such as 专业升级, 稳定耐用, 品质之选 unless the image proves the point.
+- SKU can stay only as low-hierarchy utility text. Do not make SKU a click reason.
+
+Many FALCAM products have repeated category basics: precise fit, horizontal/vertical switching, multiple ports, strap holes, and compatibility. Do not force every detail into the main copy. If the category has no unique visual hammer, system name + compatible model + product type can be the strongest first-image message.
+
+Some professional small selling points are hard to prove in one search image. It is acceptable to express them with concise copy or a restrained label. If good detail material exists, suggest one integrated detail callout; if not, improve the main copy instead of demanding impossible visual proof.
+
+Maglink is FALCAM's magnetic quick-release strap/wrist-strap series. For straps, wrist straps, and carrying systems, treat Maglink like a system asset similar to F22/F38/F50, not as decorative English copy. Keep it when it helps users recognize the series.
+
 ## FALCAM Mounted-Host Rules
 
 Use the host device to establish compatibility and use, but do not let the host become the hero.
@@ -150,6 +168,8 @@ Suggested fixes:
 - add subtle edge prompt, box, or highlight around the accessory;
 - rewrite copy as "适用于索尼 A7M5/A7R5 兔笼", not just the camera model.
 
+For black camera bodies with black cages, L-plates, side handles, base plates, or other mounted accessories, the product often blends into the host. Suggest restrained edge highlights, thin cool-gray outlines, local brightening, or subtle material contrast on the accessory. Do not use thick glow, heavy arrows, or loud outlines that break the professional tone.
+
 ## FALCAM Small-Part Callout Rules
 
 When the product is a small part in a camera system and must be shown in mounted/on-body context, use subtle callouts:
@@ -158,6 +178,7 @@ When the product is a small part in a camera system and must be shown in mounted
 - light outline;
 - subtle box;
 - 360-degree arrow for real rotation function.
+- one integrated detail crop only when the part is too small to understand otherwise.
 
 Avoid:
 
@@ -166,6 +187,9 @@ Avoid:
 - strong glow;
 - full-screen arrows/icons;
 - low-price detail-page collage.
+- pasted white-card detail images that look like a sticker and break the image's color system.
+
+If a detail crop is needed, make it visually belong to the image: match the gray/black/red palette, use restrained shadow and radius, and keep it secondary to the main product.
 
 ## FALCAM Series vs Single Product
 
@@ -189,3 +213,6 @@ If copy says "F38 快装套件系列", multiple components can be valid. If copy
 | quick-release system | system model, quick-release action, compatibility, structural details |
 | strap | wearing scene, buckle structure, material, camera connection |
 | small accessory / connector | callout, structure close-up, mounted position, connection problem solved |
+| action camera support | mounted relationship, folding form, magnetic quick attach, tripod quick-release base, shooting workflow |
+
+For action-camera supports and small photography accessories, the host camera can occupy meaningful visual space. Do not treat that as a problem when the accessory is still readable and the copy sells the support. The camera is often the proof of use.

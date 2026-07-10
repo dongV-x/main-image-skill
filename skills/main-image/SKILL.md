@@ -26,21 +26,25 @@ Before giving a final review or plan:
    - Planning: the user wants main-image directions for a product.
    - Rewrite: the user mainly wants copy, badges, or layout improved.
 2. Inspect the provided image or materials first. Do not ask for information that is visible or already provided.
-3. If key information is missing, proceed with labeled assumptions and ask at most 3 high-value questions only when the answer would materially change the judgment.
-4. Apply the fixed judgment order:
+3. If no image is provided, switch to planning mode. Use the supplied brand, product, selling points, target audience, and material notes to build assumptions, then give viable main-image directions, material needs, and one recommended sketch. Do not pretend to have inspected an image.
+4. Treat the user's stated "current selling point" as an input clue, not as the final strategy. Operators may describe a broad product with rough words such as "多功能"; compare that clue with the image, product form, and search context before judging.
+5. Judge material flexibility before giving layout changes. Do not require the user to provide asset constraints. When a better main image clearly needs moving a model, rebuilding a clean text area, or re-rendering product/scene materials, give that best target first if it is reasonably within a design team's ability. Then add one short fallback for the case where the current image cannot be moved. If the asset is clearly a hard one-piece render and difficult to rebuild, make the main recommendation practical with cropping, scaling, copy removal, badge consolidation, and local cleanup. Do not draw two sketches by default.
+6. If key information is missing, proceed with labeled assumptions and ask at most 3 high-value questions only when the answer would materially change the judgment.
+7. Apply the fixed judgment order:
    - product subject clarity;
    - click reason;
-   - clean visual hierarchy and brand fit;
+   - clean visual hierarchy, background cleanliness, and brand fit;
    - copy accuracy;
-   - copy layout;
+   - copy layout and text-background cleanliness;
+   - target user and scene fit;
    - scene/material support;
    - selling-point overload;
    - compliance risk.
-5. Separate severity:
+8. Separate severity:
    - fatal issues: subject unclear, false benefit, compliance risk, severe brand mismatch;
    - major issues: weak copy, messy hierarchy, unsupported scene, product not prominent;
    - minor optimizations: placement, wording, badge phrasing, subtle callout.
-6. If the image is already good, say so. Do not invent problems to look useful.
+9. If the image is already good, say so. Do not invent problems to look useful.
 
 ## Review Mode
 
@@ -84,3 +88,15 @@ If a claim fails any gate, do not recommend it as main copy. Mark it as unsuppor
 ## Output Language
 
 Respond in the user's language. If the user is Chinese-speaking or the material is Chinese ecommerce copy, use concise Chinese operating language.
+
+## Output Style
+
+For Chinese operator-facing reports, apply the `stop-slop` style: cut AI-like filler, avoid over-formal consulting language, and write like an experienced ecommerce operator giving feedback to a designer.
+
+End review reports with one recommended overall revision example. The report can list separate problems first, but the final section must pull copy, product placement, detail images, and layout into one concrete direction so the operator can picture the revised main image.
+
+For main-image review and planning reports, include one simple 1:1 SVG visual layout sketch by default. Prefer SVG/HTML or another rendered visual format over ASCII text. The sketch is not a design spec and should not copy a fixed company template. It should show the recommended layout for this image: logo, main copy, product display area, badge/subcopy when used, and at most one optional detail/scene placeholder. Do not put explanatory notes in the sketch unless they are part of the visual handoff.
+
+Skip the sketch only when the user explicitly asks not to include one, or when the task is not a review/planning report, such as a tiny copy-only rewrite, a process question, or a status note.
+
+For reviews of an existing main image, prefer an image-informed sketch that keeps the original background, main product direction, and key composition when they are worth keeping. Use a plain wireframe mainly for new-image planning, heavy rebuilds, or cases where the original image should not guide the revision. Draw only one recommended sketch by default.

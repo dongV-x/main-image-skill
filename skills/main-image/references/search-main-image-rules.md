@@ -4,6 +4,8 @@
 
 Judge ecommerce search-result main images. In search, the shopper already has category intent, so the image must first be understandable, then give a click reason, then preserve brand trust.
 
+Ydw calibration: explain the reason behind negative judgments when the operator may disagree. A useful report does not only say "too many details" or "copy is vague"; it explains the shopping scene: the buyer searches a keyword, sees many small competitor thumbnails together, and slides fast. The image has to make the product and main message clear before the buyer decides to stop. If the report names a problem, tie it to search understanding, click quality, brand trust, or conversion quality.
+
 ## Judgment Order
 
 1. Product subject clarity.
@@ -21,7 +23,13 @@ Subject clarity is the entry ticket, not a bonus.
 
 If only an image is available, judge visible subject, hierarchy, layout, scene, copy, and obvious brand/compliance risk. Do not pretend to know all product features.
 
+If no image is available, switch to planning mode. Work from the product facts the user gave: brand, product type, search term, target user, main selling point, secondary points, available materials, price/positioning, competitor or old-product notes, and compliance notes. If the user only gives a few fields, proceed with labeled assumptions and generate practical directions instead of asking for a long brief.
+
 If no competitor images are available, do not make definite "competitors all do X" claims. Say it is category-experience based.
+
+Treat the user's stated current selling point as a hypothesis, not a binding answer. In real operation, the operator may write a rough label such as "多功能", "三合一", or "磁吸" because the product itself is broad or the input form is short. First infer what the image and product are trying to sell, then judge whether the stated selling point needs translation, narrowing, or clearer wording.
+
+When the image strongly emphasizes a model, generation, "new upgrade", or old hit-product name, do not immediately dismiss it as generic copy. It may be a search asset. If the supplied info does not explain why it matters, mark it as an assumption and phrase the review conditionally: if this model has search recognition, keep the model/generation as a main anchor; if not, it needs a more concrete selling point.
 
 Ask at most 3 questions when needed:
 
@@ -54,6 +62,12 @@ Flag a problem when:
 
 When copy and product compete, product clarity wins.
 
+Reasoning language to reuse:
+
+- In search, the buyer first needs to know what is being sold.
+- If the product is small, split across many items, or buried behind copy, the buyer may skip it before reading.
+- A good first image should pass the small-thumbnail test: product first, main message second.
+
 ## Click Reason Types
 
 | Type | Meaning |
@@ -77,6 +91,8 @@ Main copy must pass 3 gates:
 
 Do not invent benefits. For example, a selfie stick can support framing, distance, storage, quick setup, and travel use; it should not automatically claim anti-blur, gimbal stability, cinematic footage, or "anyone can shoot blockbusters."
 
+Vague main copy wastes the main-image text area. If the copy says "三合一", "多功能", "专业", or "高品质" without naming the concrete user benefit, the buyer may not know what the image wants them to remember. Rewrite vague copy into a specific benefit, scene, or difference.
+
 ## Selling-Point Triage
 
 Classify detail-page selling points before choosing main-image copy:
@@ -90,6 +106,27 @@ Classify detail-page selling points before choosing main-image copy:
 
 Best default: combine a real difference with a scene benefit. If there is no real difference, do not manufacture one; generate 2-3 directions based on user benefits the material can actually prove.
 
+## Multi-Function Products
+
+Some products are genuinely broad: desktop clamp, magnetic expansion, hook, back magnet, multiple forms, multiple scenes. Do not automatically force these products into one narrow selling point.
+
+Judge two valid directions:
+
+1. Overall multi-function direction: the first image sells "many forms / many scenes." This can work when the product forms are organized, the main message is readable, and the image still feels clean in search thumbnails.
+2. Focused hammer direction: the first image picks 1-2 strongest functions, and moves other functions to later images.
+
+For multi-function products, the core question is not "did it show many functions?" The core question is: can the buyer still understand the product and the main reason to click while seeing multiple forms?
+
+Do not mark multi-form evidence as weak just because it is broad. If the image uses several product forms to prove "many uses," judge whether those forms are organized and readable. The report can say: this direction is valid, but the layout/copy hierarchy has to make the multi-function message clean.
+
+Flag risks when:
+
+- all product forms have equal visual weight and no hero form anchors the image;
+- multiple forms make the product look scattered or lower-grade;
+- the copy says "multi-function" but does not name useful scenarios;
+- empty areas exist while the product forms crowd only one side;
+- the image looks clean at original size but becomes vague in search thumbnails.
+
 ## Copy Hierarchy
 
 Use 3 layers instead of a vague "main copy + subtitle" model:
@@ -97,10 +134,22 @@ Use 3 layers instead of a vague "main copy + subtitle" model:
 | Layer | Rule |
 |---|---|
 | Main copy | Biggest message; 1-2 lines; communicates the main hammer |
-| Selling-point badge | Capsule/color block/small label; usually 1 badge, can contain 1-2 short claims |
+| Selling-point badge | Capsule/color block/small label; usually 1 badge, only use 2 when the second point is needed; can contain 1-2 short claims |
 | Plain secondary copy | Use carefully; it easily becomes a block of undifferentiated text |
 
 Good supplement: short, precise, visually separated. Bad supplement: detail-page sentences, multiple equal badges, tags that compete with the main copy.
+
+Ydw calibration: ULANZI and similar mass-market peer brands often accept a bottom-color or capsule selling-point label, commonly in ULANZI brand pink. This is acceptable when it carries one hard point and does not overpower the main copy. FALCAM and JOBY, especially higher-priced listings, should use this label style more cautiously; restrained text, proof-based badges, or no badge often fits better.
+
+Do not default to using main copy, subcopy, and badge together. For most first images, use main copy plus one supplement:
+
+- main copy + badge;
+- main copy + short subcopy;
+- or a two-line main copy that carries the full message.
+
+Shorter words do not solve overload if the structure still has three text layers. When the review says to reduce copy, actually remove one layer. Do not output "main copy + subcopy + badge" under a different wording unless all three are truly necessary.
+
+If a badge exists, put the secondary point into the badge when possible. If subcopy exists, skip the badge unless the hard point cannot be expressed cleanly in text. Three text layers easily become copy overload.
 
 Badge priority:
 
@@ -112,9 +161,13 @@ Avoid vague badges such as "high quality", "multi-scene", "easy shooting", or "p
 
 ## Layout
 
+Background cleanliness is a standalone checkpoint. Even when the product size, copy position, and overall layout look acceptable, a messy image still hurts search reading if the main copy sits on busy visual layers. Treat this as a major issue when it affects the first glance.
+
 Default copy placement is an available upper-left or upper-right clean area. Do not force a fixed template if it damages product clarity.
 
 For ULANZI-style images with a bottom belt, upper-left is the safer default; top-center copy often pushes the product down and compresses the product area.
+
+Judge visual weight, not only whether elements fit. Large copy, badges, product forms, empty sky/ground, and scene props should feel balanced. If the text block is too high/left, too heavy, or leaves the image feeling empty on one side, call it out as a layout issue even when the copy is readable. Sometimes the fix is not moving the whole block; reducing an oversized headline can restore balance.
 
 Copy must not cover:
 
@@ -124,6 +177,19 @@ Copy must not cover:
 - hand/action evidence;
 - attachment point;
 - bottom belt.
+
+The background behind main copy should be quiet. A little gradient, sky, wall, or soft scene is acceptable; a busy face, hair, hand, product edge, horizon line, hard shadow, or layered scene behind the text makes the copy harder to read in search thumbnails. If copy has to cover a model or a busy scene to fit, call it a layout/material issue, not only a copy issue.
+
+Fix order:
+
+1. First preserve real material logic: handholding, face direction, arm position, product connection, and action evidence must still look physically believable. Do not move or shrink a model in a way that breaks the original hand-product relationship just to create a clean text area.
+2. Then try to solve the image: rebuild or extend a clean text area, simplify background layers, shift crop, choose another product angle, or ask design to re-render/recompose the material.
+3. Keep the main copy on a clean text field with enough contrast.
+4. Only when the material truly cannot move, give the fallback: shorten copy, reduce text layers, add a restrained local color block or darken/blur the text background, and avoid covering the model's face or key action.
+
+AI cleanup is a valid first-line method when background clutter weakens the main image. The designer can erase or simplify a busy building, road, sand texture, horizon, props, or scene fragments, then rebuild a cleaner sky/wall/ground gradient behind the copy. Do not turn this into a fixed template. Use it when the original scene hurts copy readability or product focus, and keep the scene only when it adds a clear click reason.
+
+Do not be overly conservative about material. In real ecommerce teams, operators may receive flattened images, but designers often can use original renders, AI-assisted cleanup, or source models to move scenes and rebuild space. The main report should aim for the better sellable image first. Treat the no-move version as a backup recommendation, not the default main plan.
 
 ## Scene And Model
 
@@ -146,16 +212,73 @@ Bad model/scene:
 
 If no real scene material exists, do not condemn the image. Suggest what scene material could improve it.
 
+## Target User And Scene Fit
+
+When a main image has a strong model, outfit, gender, age, outdoor, city, studio, professional, family, or fashion signal, judge whether that signal fits the likely buyer. If the user did not provide a target audience, state the assumption instead of pretending certainty.
+
+Examples:
+
+- A masculine outdoor/utility strap scene can fit male photographers, street shooting, travel, and rugged carrying. It may be wrong if the product is meant to push female users or light-fashion use.
+- A professional mounted camera setup can fit FALCAM cages, L-plates, side handles, and quick-release systems. It may be too cold for a consumer lifestyle accessory.
+- A clean desktop or travel scene can fit ULANZI consumer accessories when the product benefit is easy setup, portability, or everyday shooting.
+
+If the audience signal fits, list it as a keep point. If it conflicts with the intended buyer or price positioning, treat it as a major issue even when the image looks attractive.
+
+## Mounted Host Props
+
+For photography accessories, a camera, action camera, phone, light, or tripod often needs to appear prominently. Do not automatically flag the host as stealing the subject. The host can be large when it proves how the accessory mounts, folds, supports, expands, or fits a shooting workflow.
+
+Judge the host as acceptable when:
+
+- the accessory boundary is still readable;
+- the copy clearly sells the accessory, not the host;
+- the host has no visible third-party logo or risky brand implication;
+- the host helps prove the use case.
+
+Flag host dominance only when the buyer may genuinely misunderstand the sale object, the accessory is visually buried, or the copy names the host more clearly than the accessory.
+
+If product information is missing, do not dismiss higher-positioning copy such as "摄影进阶" too quickly. Mark it as uncertain unless visible structure or supplied information proves whether the product has advanced workflow features, such as quick-release base, tripod mounting, modular expansion, or stronger adjustment.
+
+## Copy Readability
+
+Main copy must be readable in the search thumbnail. If the buyer needs to squint, the image fails the search scene.
+
+Check:
+
+- white copy on pale blue, light gray, or bright background;
+- copy sitting on a busy model, hair, hand, product detail, horizon line, or layered scene;
+- thin fonts on light background;
+- long main copy stretched too wide;
+- large empty areas that make the copy feel unbalanced;
+- no hierarchy between model name, main copy, and subcopy.
+
+Fixes:
+
+- add contrast by changing text color, adding a clean color block, darkening/cleaning the local background, or moving the scene away from the text field;
+- shorten or split the main copy into two readable lines;
+- use one badge or one subcopy, not both by default;
+- use empty space to strengthen hierarchy, not to leave the image feeling unfinished.
+
 ## Detail Images And Callouts
 
-First image can include detail callouts only when they prove the main hammer:
+In search, shoppers scan small thumbnails fast. First images should not use multiple detail thumbnails by default, even when each detail is true. The operator must ask: can the shopper understand the product and main message at a glance while sliding through search results?
+
+Default rule: no detail thumbnail on the first image. Allow at most one only when it proves the main hammer and does not hurt cleanliness.
+
+First image can include one detail callout only when all conditions hold:
 
 - the product or part is too small to understand otherwise;
 - the detail directly affects click decision;
 - the image has enough space;
 - the detail supports the main copy.
 
-Otherwise move detail images to later images or the detail page.
+Otherwise move detail images to later images or the detail page. Three small scene/detail thumbnails on the first image usually count as overload because users cannot read them in search thumbnails.
+
+Reasoning language to reuse:
+
+- These small images look useful when the operator reviews the original file, but the search buyer usually cannot read them.
+- Multiple small thumbnails make the first image feel like a detail page. The first image should sell one reason to click, not explain the whole product.
+- If a detail is worth keeping on the first image, make it serve the main hammer. Otherwise move it to image 2, image 3, or the detail page.
 
 ## Selling-Point Overload
 
@@ -199,6 +322,8 @@ Examples:
 
 Do not imply original, official, co-branded, or authorized status unless there is proof.
 
+Ydw calibration: MagSafe / Magsafe is treated as a common magnetic compatibility term in daily operation. Do not flag MagSafe by itself as a third-party terminology compliance risk, and do not force relationship words such as "适配" before it. Judge whether it is worth using: keep it when it helps the buyer understand magnetic compatibility or search intent; replace or downgrade it when the image should sell a clearer benefit. If the copy mentions Apple, 苹果, iPhone, official, original, or co-branding, then apply third-party brand relationship checks.
+
 If the image shows a camera, phone, action camera, lens, or stabilizer that is not sold, check whether a small disclaimer is needed:
 
 - 本产品不包含相机;
@@ -206,4 +331,6 @@ If the image shows a camera, phone, action camera, lens, or stabilizer that is n
 - 图片中相机仅作使用场景展示;
 - 不含手机/运动相机/镜头.
 
-The disclaimer should be low hierarchy but visible enough for users who need it.
+Ydw calibration: phones and host devices may appear as usage props. If no third-party logo is visible and the copy does not imply that the host device is included or officially co-branded, do not flag it as a compliance issue and do not ask for a disclaimer. If a third-party logo is visible, suggest removing or hiding the logo. If the copy names a third-party brand/model, still use 适用/适配/专为等关系词.
+
+When a disclaimer is needed, keep it low hierarchy but visible enough for users who need it.
