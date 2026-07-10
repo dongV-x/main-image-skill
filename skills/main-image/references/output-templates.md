@@ -6,16 +6,69 @@ For Chinese operator reports, use `stop-slop` style:
 
 - write in plain ecommerce operator language;
 - cut AI-like filler and consulting tone;
+- default to a readable operator conversation format, not a heavy consulting report;
+- keep useful tables, especially the core diagnosis table, but do not turn every section into a table;
 - avoid vague words such as "优化构图", "增强质感", "提升点击率" unless paired with a concrete action;
 - explain why a problem hurts search behavior when the operator may not agree;
 - after separate diagnosis, always give one recommended overall revision example so the operator can picture the final image.
-- include one lightweight SVG visual layout sketch by default for main-image review and planning reports. Use a rendered wireframe, not ASCII text. The sketch only shows placement and hierarchy, not final visual design.
+- keep the default review concise: usually 6-8 sections max. Do not output every possible template block unless the user asks for a full report.
+- include one lightweight visual sketch by default for reviews and planning reports, including planning reports without an input image. The sketch should look like a simplified main image: background blocks, product silhouette/placeholder shapes, copy, badges, and visual weight. If the platform can render SVG, use a rendered SVG sketch. If the platform shows raw code, keep the SVG short and clearly labeled as a renderable artifact. Do not replace the sketch with only a layout table or pure text wireframe.
 - skip the sketch only when the user explicitly asks not to include one, or when the task is not a review/planning report, such as a tiny copy-only rewrite, a process question, or a status note.
 - for existing-image reviews, prefer an image-informed sketch that keeps useful parts of the original image. Use a plain wireframe mainly for new-image planning or heavy rebuilds. Draw only one recommended sketch by default to control cost.
 - consider asset constraints, but do not require the user to provide them. Judge likely flexibility from the image first. Do not be overly conservative, but preserve real material logic: do not move or shrink a model in a way that breaks handholding, face direction, arm position, product connection, or action evidence. When a better image needs a clean copy area, simplify/rebuild the background, adjust crop, choose another product angle, or recompose materials in a believable way. Treat the no-move version as a fallback, not the default main plan.
 - if a model/generation/upgrade phrase is visually emphasized but the user did not explain it, treat it as a possible search asset and review it conditionally instead of rejecting it as vague copy.
 
-## Review Report
+## Default Review Report
+
+Use this by default for normal main-image reviews. It should feel like an experienced operator talking to another operator, with one compact table for scanability.
+
+```markdown
+**一句话结论**
+[最大优点或最大问题。1-2 句，不要空话。]
+
+**我先判断**
+[当用户信息少时写：品牌/产品/主推卖点/人群或场景假设。不确定就标出来。信息充分时可以省略。]
+
+**核心诊断**
+| 项 | 判断 | 依据 |
+|---|---|---|
+| 主体清楚 | [通过/风险/不通过] | [...] |
+| 点击理由 | [...] | [...] |
+| 文案准确 | [...] | [...] |
+| 文案布局 | [...] | [include whether the copy sits on a clean enough background, and whether text covers a model, hand, product, horizon, or busy scene] |
+| 场景/人群 | [...] | [if the image has strong gender, age, outfit, outdoor, city, professional, or lifestyle signals, judge whether it fits the likely buyer; if unknown, state assumptions] |
+| 卖点堆砌 | [...] | [...] |
+| 品牌感 | [...] | [...] |
+| 合规 | [...] | [...] |
+
+**保留项**
+- [2-4 条。只写真的值得保留的。]
+
+**主要问题**
+1. [问题 + 为什么影响搜索/品牌/理解]
+2. [...]
+3. [...]
+
+**建议改法**
+1. [...]
+2. [...]
+3. [...]
+
+**推荐文案**
+- 主文案：[...]
+- 标签/补充：[...]
+- 不建议写：[...]
+
+**最后建议示例**
+[给一个你认可度最高、也最可执行的整体改法。先自主判断素材可动性，不要求用户必须填写。不要过度保守，但必须保留真实素材关系：人物手持、手臂方向、产品连接、脸部视线和动作证据不能为了文案区被硬挪硬缩。如果需要更干净的文案区，优先考虑清理/延展背景、调整裁切、换产品角度或重新组合素材。必须把主文案、产品位置、卖点图取舍、标签/副文案、文案背景干净度和整体布局放到一起说。不要只罗列选项。不要默认同时使用主文案、副文案和标签；如果说要减字，就真的删掉一层，优先选择主文案 + 一个补充层。]
+
+**简化草图**
+[默认必须给 1 张可视化草图。草图要像一张简化主图：有背景色块、产品简化形态/占位、主文案、标签、产品区域和视觉重心。能渲染 SVG 时给 1:1 SVG 草图；不能确认渲染时，也要用简化画面式草图，不要只给布局表或纯文字线框。不要裸露很长的 SVG 源码。]
+```
+
+## Full Review Report
+
+Use this only when the user explicitly asks for a complete report, audit, or exportable review document.
 
 ```markdown
 **一句话结论**
@@ -35,9 +88,9 @@ For Chinese operator reports, use `stop-slop` style:
 | 主体清楚 | [通过/风险/不通过] | [...] |
 | 点击理由 | [...] | [...] |
 | 文案准确 | [...] | [...] |
-| 文案布局 | [...] | [include whether the copy sits on a clean enough background, and whether text covers a model, hand, product, horizon, or busy scene] |
-| 背景干净 | [...] | [judge whether the overall image and especially the text background are clean enough for search thumbnails] |
-| 人群场景 | [...] | [if the image has strong gender, age, outfit, outdoor, city, professional, or lifestyle signals, judge whether it fits the likely buyer; if unknown, state assumptions] |
+| 文案布局 | [...] | [...] |
+| 背景干净 | [...] | [...] |
+| 人群场景 | [...] | [...] |
 | 场景素材 | [...] | [...] |
 | 卖点堆砌 | [...] | [...] |
 | 品牌感 | [...] | [...] |
@@ -60,10 +113,10 @@ For Chinese operator reports, use `stop-slop` style:
 - [...]
 
 **最后建议示例**
-[给一个你认可度最高、也最可执行的整体改法。先自主判断素材可动性，不要求用户必须填写。不要过度保守，但必须保留真实素材关系：人物手持、手臂方向、产品连接、脸部视线和动作证据不能为了文案区被硬挪硬缩。如果需要更干净的文案区，优先考虑清理/延展背景、调整裁切、换产品角度或重新组合素材。必须把主文案、产品位置、卖点图取舍、标签/副文案、文案背景干净度和整体布局放到一起说。不要只罗列选项。不要默认同时使用主文案、副文案和标签；如果说要减字，就真的删掉一层，优先选择主文案 + 一个补充层。]
+[给一个你认可度最高、也最可执行的整体改法。]
 
 **简化草图**
-[用 1:1 SVG 视觉草图表达整体改法。评审已有主图时，优先画贴近原图的简化改图草图，保留原图里值得保留的背景、产品方向、主视觉关系和关键形态；新图策划或需要重做时，再用抽象线框。草图不能为了排版把真实素材关系画崩：人物手持、手臂方向、产品连接和脸部视线要符合原图逻辑。草图里的主文案、标签和占位必须和“最后建议示例”一致。不要用 ASCII 文字框，不要照搬固定设计规范，不要在图里写解释性说明。不要放用户看不懂的泛占位。默认只画 1 张最推荐草图，不给每个备选方向都画，也不生成精致成品图。]
+[默认必须给 1 张可视化草图。优先给像简化主图的草图；只有平台能渲染或用户明确要求时输出 SVG。不能渲染时，也要用简化画面式草图，不要只给布局表。]
 
 **可选改图方向**
 | 方向 | 为什么成立 | 风险 | 素材/执行要求 |
@@ -115,7 +168,7 @@ For Chinese operator reports, use `stop-slop` style:
 - 合规注意：
 
 **简化草图**
-[按推荐方向给 1 张轻量 1:1 视觉线框草图，帮助视觉理解产品、文案、标签和素材的位置关系。]
+[按推荐方向给 1 张轻量 1:1 可视化草图，帮助视觉理解产品、文案、标签和素材的位置关系。无图策划也必须给草图，而且要像简化主图，不要只给布局表或纯文字线框。]
 ```
 
 ## Copy Rewrite Mini-Output

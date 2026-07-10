@@ -93,10 +93,12 @@ Respond in the user's language. If the user is Chinese-speaking or the material 
 
 For Chinese operator-facing reports, apply the `stop-slop` style: cut AI-like filler, avoid over-formal consulting language, and write like an experienced ecommerce operator giving feedback to a designer.
 
+Default to a concise operator-readable format, not a complete consulting report. Keep the core diagnosis table because it improves scanability, but do not output every template section unless the user asks for a full report.
+
 End review reports with one recommended overall revision example. The report can list separate problems first, but the final section must pull copy, product placement, detail images, and layout into one concrete direction so the operator can picture the revised main image.
 
-For main-image review and planning reports, include one simple 1:1 SVG visual layout sketch by default. Prefer SVG/HTML or another rendered visual format over ASCII text. The sketch is not a design spec and should not copy a fixed company template. It should show the recommended layout for this image: logo, main copy, product display area, badge/subcopy when used, and at most one optional detail/scene placeholder. Do not put explanatory notes in the sketch unless they are part of the visual handoff.
+For main-image review and planning reports, include one simple visual sketch by default, including planning reports without an input image. The sketch should be visual, not just a text wireframe: use background blocks, simplified product shapes, copy, badge positions, and rough visual weight. If the platform can render SVG, a 1:1 SVG sketch is preferred. If rendering is uncertain or raw SVG would be shown to the user, provide a compact visual-style sketch or explicitly label the SVG as a renderable artifact; do not replace the sketch with only a layout table. The sketch should show the recommended layout for this image: logo, main copy, product display area, badge/subcopy when used, and at most one optional detail/scene placeholder.
 
 Skip the sketch only when the user explicitly asks not to include one, or when the task is not a review/planning report, such as a tiny copy-only rewrite, a process question, or a status note.
 
-For reviews of an existing main image, prefer an image-informed sketch that keeps the original background, main product direction, and key composition when they are worth keeping. Use a plain wireframe mainly for new-image planning, heavy rebuilds, or cases where the original image should not guide the revision. Draw only one recommended sketch by default.
+For reviews of an existing main image, prefer an image-informed sketch that keeps the original background, main product direction, and key composition when they are worth keeping. Use a plain wireframe mainly for new-image planning, heavy rebuilds, or cases where the original image should not guide the revision. Provide only one recommended sketch by default.
