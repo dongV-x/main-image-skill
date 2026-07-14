@@ -11,6 +11,7 @@ For Chinese operator reports, use `stop-slop` style:
 - avoid vague words such as "优化构图", "增强质感", "提升点击率" unless paired with a concrete action;
 - explain why a problem hurts search behavior when the operator may not agree;
 - after separate diagnosis, always give one recommended overall revision example so the operator can picture the final image.
+- before giving recommended copy, select and name one structure: `主文案单独表达`、`主文案 + 副文案`、or `主文案 + 标签`. Do not output all three layers together. A two-line main copy still counts as one main copy block.
 - keep the default review concise: usually 6-8 sections max. Do not output every possible template block unless the user asks for a full report.
 - include one lightweight visual sketch by default for reviews and planning reports, including planning reports without an input image. The sketch should look like a simplified main image: background blocks, product silhouette/placeholder shapes, copy, badges, and visual weight. If the platform can render SVG, use a rendered SVG sketch. If the platform shows raw code, keep the SVG short and clearly labeled as a renderable artifact. Do not replace the sketch with only a layout table or pure text wireframe.
 - skip the sketch only when the user explicitly asks not to include one, or when the task is not a review/planning report, such as a tiny copy-only rewrite, a process question, or a status note.
@@ -55,15 +56,16 @@ Use this by default for normal main-image reviews. It should feel like an experi
 3. [...]
 
 **推荐文案**
-- 主文案：[...]
-- 标签/补充：[...]
+- 文案结构：[主文案单独表达 / 主文案 + 副文案 / 主文案 + 标签]
+- 主文案：[...；需要时可分 2 行，但两行必须表达同一个主锤]
+- 副文案或标签：[只填选中的一项；没有则写“无”]
 - 不建议写：[...]
 
 **最后建议示例**
 [给一个你认可度最高、也最可执行的整体改法。先自主判断素材可动性，不要求用户必须填写。不要过度保守，但必须保留真实素材关系：人物手持、手臂方向、产品连接、脸部视线和动作证据不能为了文案区被硬挪硬缩。如果需要更干净的文案区，优先考虑清理/延展背景、调整裁切、换产品角度或重新组合素材。必须把主文案、产品位置、卖点图取舍、标签/副文案、文案背景干净度和整体布局放到一起说。不要只罗列选项。不要默认同时使用主文案、副文案和标签；如果说要减字，就真的删掉一层，优先选择主文案 + 一个补充层。]
 
 **简化草图**
-[默认必须给 1 张可视化草图。草图要像一张简化主图：有背景色块、产品简化形态/占位、主文案、标签、产品区域和视觉重心。能渲染 SVG 时给 1:1 SVG 草图；不能确认渲染时，也要用简化画面式草图，不要只给布局表或纯文字线框。不要裸露很长的 SVG 源码。]
+[默认必须给 1 张可视化草图。草图要像一张简化主图：有背景色块、产品简化形态/占位、主文案、已选中的副文案或标签、产品区域和视觉重心。不得同时画副文案和标签。能渲染 SVG 时给 1:1 SVG 草图；不能确认渲染时，也要用简化画面式草图，不要只给布局表或纯文字线框。不要裸露很长的 SVG 源码。]
 ```
 
 ## Full Review Report
@@ -148,11 +150,11 @@ Use this only when the user explicitly asks for a complete report, audit, or exp
 - 不建议作为首图主文案：
 
 **可选方向**
-| 方向 | 适合原因 | 成立条件 | 风险 | 主文案 | 标签/补充卖点 | 素材要求 | 不建议写法 |
-|---|---|---|---|---|---|---|---|
-| 方向 1 | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
-| 方向 2 | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
-| 方向 3 | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
+| 方向 | 适合原因 | 成立条件 | 风险 | 文案结构 | 主文案 | 副文案或标签 | 素材要求 | 不建议写法 |
+|---|---|---|---|---|---|---|---|---|
+| 方向 1 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
+| 方向 2 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
+| 方向 3 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
 
 **推荐排序**
 优先试 [...]; 其次 [...]; 如果素材不足，用 [...] 保底。
@@ -160,7 +162,7 @@ Use this only when the user explicitly asks for a complete report, audit, or exp
 **视觉对接稿**
 - 主体：
 - 文案位置：
-- 标签：
+- 补充层：[副文案或标签，二选一；没有则写无]
 - 人群/场景：
 - 场景/素材：
 - 细节图/圈选：
@@ -168,7 +170,7 @@ Use this only when the user explicitly asks for a complete report, audit, or exp
 - 合规注意：
 
 **简化草图**
-[按推荐方向给 1 张轻量 1:1 可视化草图，帮助视觉理解产品、文案、标签和素材的位置关系。无图策划也必须给草图，而且要像简化主图，不要只给布局表或纯文字线框。]
+[按推荐方向给 1 张轻量 1:1 可视化草图，帮助视觉理解产品、主文案、已选中的补充层和素材的位置关系。无图策划也必须给草图，而且要像简化主图，不要只给布局表或纯文字线框。]
 ```
 
 ## Copy Rewrite Mini-Output
@@ -180,11 +182,11 @@ When the user only asks for copy options:
 [当前产品/图片最适合哪类点击理由，哪些词不能写。]
 
 **推荐文案**
-| 类型 | 主文案 | 标签 | 为什么成立 | 风险 |
-|---|---|---|---|---|
-| 差异+场景 | [...] | [...] | [...] | [...] |
-| 场景代入 | [...] | [...] | [...] | [...] |
-| 保守清晰 | [...] | [...] | [...] | [...] |
+| 类型 | 文案结构 | 主文案 | 副文案或标签 | 为什么成立 | 风险 |
+|---|---|---|---|---|---|
+| 差异+场景 | [...] | [...] | [...] | [...] | [...] |
+| 场景代入 | [...] | [...] | [...] | [...] | [...] |
+| 保守清晰 | [...] | [...] | [...] | [...] | [...] | [...] |
 
 **不建议**
 - [...]

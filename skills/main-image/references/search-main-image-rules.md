@@ -129,27 +129,23 @@ Flag risks when:
 
 ## Copy Hierarchy
 
-Use 3 layers instead of a vague "main copy + subtitle" model:
+First-image copy has a fixed text budget. Choose one of these three structures before writing the words:
 
-| Layer | Rule |
-|---|---|
-| Main copy | Biggest message; 1-2 lines; communicates the main hammer |
-| Selling-point badge | Capsule/color block/small label; usually 1 badge, only use 2 when the second point is needed; can contain 1-2 short claims |
-| Plain secondary copy | Use carefully; it easily becomes a block of undifferentiated text |
+| Structure | When to use | Rule |
+|---|---|---|
+| Main copy only | The product name and selling point need to be said together | The main copy may use 1-2 visual lines. The second line completes the same claim; it is not a separate selling point. |
+| Main copy + plain subcopy | The main hammer needs one short explanation | The subcopy only explains, narrows, or proves the main hammer. |
+| Main copy + badge area | A hard fact needs a quick visual hit | Usually one badge. A second short, same-level hard fact is allowed only when both are necessary to understand the product. |
 
-Good supplement: short, precise, visually separated. Bad supplement: detail-page sentences, multiple equal badges, tags that compete with the main copy.
+Never use `main copy + plain subcopy + badge` by default. Three text layers make a search thumbnail feel busy even when each sentence is short. When the review says to reduce copy, remove one layer instead of shortening all three.
+
+Use a two-line main copy when the claim itself is long. For example, split `磁吸随手拍 / 一支搞定多形态` as one visual statement; do not add a third `自拍杆 / 三脚架` badge unless that hard fact is more important than the second line. Put the displaced point on a later image.
+
+Good supplement: short, precise, visually separated. Bad supplement: detail-page sentences, multiple equal badges, or tags that repeat the main copy.
 
 Ydw calibration: ULANZI and similar mass-market peer brands often accept a bottom-color or capsule selling-point label, commonly in ULANZI brand pink. This is acceptable when it carries one hard point and does not overpower the main copy. FALCAM and JOBY, especially higher-priced listings, should use this label style more cautiously; restrained text, proof-based badges, or no badge often fits better.
 
-Do not default to using main copy, subcopy, and badge together. For most first images, use main copy plus one supplement:
-
-- main copy + badge;
-- main copy + short subcopy;
-- or a two-line main copy that carries the full message.
-
-Shorter words do not solve overload if the structure still has three text layers. When the review says to reduce copy, actually remove one layer. Do not output "main copy + subcopy + badge" under a different wording unless all three are truly necessary.
-
-If a badge exists, put the secondary point into the badge when possible. If subcopy exists, skip the badge unless the hard point cannot be expressed cleanly in text. Three text layers easily become copy overload.
+If a badge exists, put the secondary point into the badge when possible. If subcopy exists, skip the badge unless the hard point cannot be expressed cleanly in text. Do not make a vague exception for three layers just because the product has many selling points; choose the one point that deserves the first image and move the rest to later images.
 
 Badge priority:
 

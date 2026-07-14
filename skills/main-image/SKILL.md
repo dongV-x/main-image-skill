@@ -85,6 +85,8 @@ Main-image copy must pass 3 gates:
 
 If a claim fails any gate, do not recommend it as main copy. Mark it as unsupported or ask for more information.
 
+Before recommending copy or drawing the sketch, choose one copy structure and state it clearly: `main copy only`, `main copy + plain subcopy`, or `main copy + one badge area`. Do not use main copy, subcopy, and badge together by default. A long main claim may wrap across two visual lines; the line break is part of the same main copy, not permission to add another selling-point layer.
+
 ## Output Language
 
 Respond in the user's language. If the user is Chinese-speaking or the material is Chinese ecommerce copy, use concise Chinese operating language.
