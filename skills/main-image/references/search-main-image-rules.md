@@ -147,6 +147,14 @@ Ydw calibration: ULANZI and similar mass-market peer brands often accept a botto
 
 If a badge exists, put the secondary point into the badge when possible. If subcopy exists, skip the badge unless the hard point cannot be expressed cleanly in text. Do not make a vague exception for three layers just because the product has many selling points; choose the one point that deserves the first image and move the rest to later images.
 
+When removing or downgrading a selling point from the first image, do not stop at "delete it." State why it leaves the first image and what happens next:
+
+- keep it on image 2 or 3 when it still affects buying judgment and needs a larger visual proof;
+- move it to the detail page when it is useful but only matters after the buyer clicks;
+- remove it entirely only when it is repetitive, vague, unsupported, or irrelevant, and name that reason.
+
+Example: if `适配 DJI RS5` is the current search anchor, keep it as the first-image main copy. Move the long `兼容 RS4 / RS3 / RS2 / RSC2` list to a compatibility image or the detail page, because the list dilutes the RS5 focus at thumbnail size but still helps buyers compare compatibility after they click.
+
 Badge priority:
 
 1. Hard points that affect buying judgment: height, load, compatibility, quick release, handheld/tripod.
