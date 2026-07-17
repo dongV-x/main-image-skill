@@ -87,6 +87,8 @@ If a claim fails any gate, do not recommend it as main copy. Mark it as unsuppor
 
 Before recommending copy or drawing the sketch, choose one copy structure and state it clearly: `main copy only`, `main copy + plain subcopy`, or `main copy + one badge area`. Do not use main copy, subcopy, and badge together by default. A long main claim may wrap across two visual lines; the line break is part of the same main copy, not permission to add another selling-point layer.
 
+For review and planning reports, give two usable final copy options by default. Mark the stronger one as `优先推荐` and give the second as an alternative angle or wording, not filler. Keep both options inside the selected copy structure. The final overall revision example and the one default sketch must use the `优先推荐` option so the visual handoff stays clear.
+
 ## Output Language
 
 Respond in the user's language. If the user is Chinese-speaking or the material is Chinese ecommerce copy, use concise Chinese operating language.

@@ -12,6 +12,7 @@ For Chinese operator reports, use `stop-slop` style:
 - explain why a problem hurts search behavior when the operator may not agree;
 - after separate diagnosis, always give one recommended overall revision example so the operator can picture the final image.
 - before giving recommended copy, select and name one structure: `主文案单独表达`、`主文案 + 副文案`、or `主文案 + 标签`. Do not output all three layers together. A two-line main copy still counts as one main copy block.
+- give two usable final copy options by default. Mark one as `优先推荐`; make the other a real alternative angle or wording. Keep both within the selected structure, then use the `优先推荐` option in the final overall revision example and the one default sketch.
 - keep the default review concise: usually 6-8 sections max. Do not output every possible template block unless the user asks for a full report.
 - include one lightweight visual sketch by default for reviews and planning reports, including planning reports without an input image. The sketch should look like a simplified main image: background blocks, product silhouette/placeholder shapes, copy, badges, and visual weight. If the platform can render SVG, use a rendered SVG sketch. If the platform shows raw code, keep the SVG short and clearly labeled as a renderable artifact. Do not replace the sketch with only a layout table or pure text wireframe.
 - skip the sketch only when the user explicitly asks not to include one, or when the task is not a review/planning report, such as a tiny copy-only rewrite, a process question, or a status note.
@@ -57,8 +58,8 @@ Use this by default for normal main-image reviews. It should feel like an experi
 
 **推荐文案**
 - 文案结构：[主文案单独表达 / 主文案 + 副文案 / 主文案 + 标签]
-- 主文案：[...；需要时可分 2 行，但两行必须表达同一个主锤]
-- 副文案或标签：[只填选中的一项；没有则写“无”]
+- A｜优先推荐：主文案 [...；需要时可分 2 行，但两行必须表达同一个主锤]；副文案或标签 [...；只填选中的一项，没有则写“无”]
+- B｜备选：主文案 [...]; 副文案或标签 [...；只填选中的一项，没有则写“无”]
 - 不建议写：[...]
 
 **卖点取舍**
