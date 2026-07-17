@@ -105,6 +105,20 @@
     .feedback { max-width: 760px; padding: 20px 22px; background: #eef6fb; border-left: 4px solid var(--blue); }
     .feedback p { color: #425766; }
 
+    .principles-lead { max-width: 850px; color: #3c4a56; font-size: 17px; }
+    .principle-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 20px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+    .principle-grid article { min-height: 190px; padding: 20px; border-right: 1px solid var(--line); }
+    .principle-grid article:last-child { border-right: 0; }
+    .principle-num { display: block; margin-bottom: 12px; color: var(--pink); font-size: 13px; font-weight: 800; }
+    .principle-grid h3 { margin-bottom: 8px; }
+    .principle-grid p { margin: 0; color: var(--muted); font-size: 14px; }
+    .principle-takeaway { margin: 16px 0 0; padding: 14px 16px; color: #3c4a56; background: #eef6fb; border-left: 4px solid var(--blue); }
+    .principles-details { margin-top: 16px; }
+    .principle-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .principle-detail-grid article { padding: 14px; background: #f7f9fa; border: 1px solid var(--line); border-radius: 6px; }
+    .principle-detail-grid h3 { margin-bottom: 6px; font-size: 16px; }
+    .principle-detail-grid p { margin: 0; color: var(--muted); font-size: 14px; }
+
     .archive-note {
       padding: 16px 18px;
       color: #5b472d;
@@ -146,9 +160,11 @@
       .page { padding: 28px 18px 52px; }
       .top-nav { margin: 24px -18px 0; padding: 11px 18px; }
       section { padding: 32px 0; }
-      .rule-grid, .steps, .prompt-grid, .case-grid { grid-template-columns: 1fr; }
+      .rule-grid, .steps, .prompt-grid, .case-grid, .principle-grid, .principle-detail-grid { grid-template-columns: 1fr; }
       .rule-grid > div { min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); }
       .rule-grid > div:last-child { border-bottom: 0; }
+      .principle-grid article { min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); }
+      .principle-grid article:last-child { border-bottom: 0; }
       .section-head { display: block; }
       .section-no { display: block; margin-bottom: 5px; }
       h2 { font-size: 22px; }
@@ -165,6 +181,7 @@
     </header>
 
     <nav class="top-nav" aria-label="页面目录">
+      <a href="#principles">判断标准</a>
       <a href="#origin">为什么做</a>
       <a href="#what">它是什么</a>
       <a href="#use">怎么用</a>
@@ -172,8 +189,65 @@
       <a href="#cases">真实案例</a>
     </nav>
 
+    <section id="principles">
+      <div class="section-head"><span class="section-no">01</span><h2>dongV 怎么判断一张搜索主图好不好</h2></div>
+      <p class="principles-lead">这不是一套让所有主图长得一样的模板。标签、场景、多形态、人物、细节图都可以用，但要先回到用户搜索和快速滑动时的真实判断：这张图能不能一眼告诉他卖什么、最值得买什么，以及值不值得点进去。</p>
+      <div class="principle-grid">
+        <article>
+          <span class="principle-num">先看 01</span>
+          <h3>一眼知道卖什么</h3>
+          <p>搜索列表里图很小，用户不会停下来研究。产品要够清楚、够突出，不能让人第一眼还在猜卖的是支架、相机还是一堆配件。</p>
+        </article>
+        <article>
+          <span class="principle-num">再看 02</span>
+          <h3>一眼读懂主卖点</h3>
+          <p>主文案要具体，讲清最想让用户记住的那件事。首图不是说明书，不能把所有功能、场景和优势同时塞进去。</p>
+        </article>
+        <article>
+          <span class="principle-num">然后看 03</span>
+          <h3>画面要让人看得轻松</h3>
+          <p>文案后面尽量干净，产品、人物、背景和细节图不能互相抢。元素可以多，但必须有主次，不能让用户眯着眼找重点。</p>
+        </article>
+        <article>
+          <span class="principle-num">最后看 04</span>
+          <h3>表达要符合商品和品牌</h3>
+          <p>低价大众款可以更直接；专业摄影配件要更克制。不是所有标签都俗，也不是所有场景都该删，关键是有没有帮用户更快做判断。</p>
+        </article>
+      </div>
+      <p class="principle-takeaway"><strong>一句话：</strong>好的搜索主图，不是信息放得最多，而是用户快速划过时，能先看清产品，再抓住一个明确、可信的购买理由。</p>
+      <details class="principles-details">
+        <summary>展开看：这些原则具体怎么用，哪些情况可以例外</summary>
+        <div class="principle-detail-grid">
+          <article>
+            <h3>卖点标签不是越多越好</h3>
+            <p>标签只是在需要强调短卖点时使用。首图默认只选“主文案单独表达 / 主文案 + 副文案 / 主文案 + 标签”其中一种，不把三层文字全堆上。通常一到两个短标签就够了。</p>
+          </article>
+          <article>
+            <h3>多形态可以展示，但不能平均用力</h3>
+            <p>多功能支架可以用多个形态证明产品能力，但要有一个主展示，其余做辅助；或者明确把“多形态”作为唯一主题。关键是画面还要干净，不能变成产品说明页。</p>
+          </article>
+          <article>
+            <h3>人物和主机不必强行删掉</h3>
+            <p>摄影配件常常要和相机、手机一起出现，主机有时就是场景的一部分。判断重点不是“主机能不能出现”，而是用户会不会误以为在卖主机，以及配件有没有被清楚看见。</p>
+          </article>
+          <article>
+            <h3>背景乱，优先想办法处理</h3>
+            <p>特别是文案后面的背景，乱了会直接影响阅读。优先考虑换更干净的素材、局部净化、弱化背景或调整文案区；素材实在限制时，再给一套保守改法。</p>
+          </article>
+          <article>
+            <h3>品牌调性会改变“怎么突出”</h3>
+            <p>优篮子可以更直接地使用品牌色和简短底色标签。小隼 / FALCAM、JOBY 往往需要更克制的专业感，但不是禁止标签，只要标签短、硬、干净，不像促销贴纸抢主视觉。</p>
+          </article>
+          <article>
+            <h3>没有唯一答案，先把意图说清</h3>
+            <p>同一产品可以打“整体多功能”，也可以从多功能里挑一个最有竞争力的卖点。运营先想清目标人群、主卖点和场景，Skill 才能给出更贴近实际的建议。</p>
+          </article>
+        </div>
+      </details>
+    </section>
+
     <section id="origin">
-      <div class="section-head"><span class="section-no">01</span><h2>为什么做这个 Skill</h2></div>
+      <div class="section-head"><span class="section-no">02</span><h2>为什么做这个 Skill</h2></div>
       <p>主图审核很依赖运营经验。以前大家各自拿图片去问 AI，AI 不知道你们真正重视什么：搜索小图里产品要先看清、文案要说具体、卖点不能想讲什么就全塞上、优篮子和小隼也不能套同一套表达。</p>
       <p>这个 Skill 就是把 <strong>dongV 对搜索主图的判断标准</strong>写成固定规则。它不是代替运营拍板，而是让团队先快速拿到一份有依据、能和视觉继续讨论的“dongV 的建议”。</p>
       <div class="rule-grid" style="margin-top: 20px;">
@@ -193,7 +267,7 @@
     </section>
 
     <section id="what">
-      <div class="section-head"><span class="section-no">02</span><h2>它是什么，会输出什么</h2></div>
+      <div class="section-head"><span class="section-no">03</span><h2>它是什么，会输出什么</h2></div>
       <div class="rule-grid">
         <div>
           <strong>审搜索主图</strong>
@@ -236,7 +310,7 @@
     </section>
 
     <section id="use">
-      <div class="section-head"><span class="section-no">03</span><h2>最简单怎么用</h2></div>
+      <div class="section-head"><span class="section-no">04</span><h2>最简单怎么用</h2></div>
       <div class="steps">
         <article class="step">
           <span class="step-num">第 1 步</span>
@@ -302,7 +376,7 @@ cp -R main-image-skill/skills/main-image ~/.codex/skills/main-image</pre>
     </section>
 
     <section id="read">
-      <div class="section-head"><span class="section-no">03</span><h2>拿到结果后，重点看什么</h2></div>
+      <div class="section-head"><span class="section-no">05</span><h2>拿到结果后，重点看什么</h2></div>
       <ul class="compact-list">
         <li><strong>一句话结论：</strong>先抓这张图最大的优点或问题。</li>
         <li><strong>保留项：</strong>不是每张图都推倒重来，先确认哪些素材、场景、结构值得留。</li>
@@ -317,7 +391,7 @@ cp -R main-image-skill/skills/main-image ~/.codex/skills/main-image</pre>
     </section>
 
     <section id="cases">
-      <div class="section-head"><span class="section-no">04</span><h2>真实测试案例</h2></div>
+      <div class="section-head"><span class="section-no">06</span><h2>真实测试案例</h2></div>
       <div class="archive-note">
         <strong>说明：</strong>下面保留的是当时真实测试的原始提问和完整评审结论，方便新手理解“输入什么，能拿到什么”。它们是历史记录，不是固定模板。Skill 后来已继续迭代，例如首图默认采用“主文案单独表达 / 主文案 + 副文案 / 主文案 + 标签”三选一，不再默认堆三层文字。
       </div>
