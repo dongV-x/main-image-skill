@@ -33,6 +33,7 @@ Acceptable examples:
 Layout:
 
 - upper-left copy is the default safe zone;
+- keep the ULANZI brand mark at the upper-left edge, above the model number and main copy; if it sits low in the copy column, move it up and reduce it slightly;
 - main copy can be 1-2 lines;
 - use one brand-pink capsule/color-block badge to supplement 1-2 short hard points when useful;
 - two badge lines are acceptable only when both points matter and the layout stays clean;

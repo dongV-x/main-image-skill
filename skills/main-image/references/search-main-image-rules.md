@@ -182,6 +182,14 @@ Copy must not cover:
 - attachment point;
 - bottom belt.
 
+### Brand Mark Placement
+
+For square search main images, keep the brand mark in the upper-left brand zone, higher and lighter than the model number and main copy. It should confirm the brand, not compete with the selling point.
+
+Flag it only when the mark sits noticeably low, crowds the copy column, or becomes too large for the available space. Use this short operator-facing instruction:
+
+> 品牌标识偏下，建议上移到左上角并略微缩小，给型号和主文案留出更清楚的层级。
+
 The background behind main copy should be quiet. A little gradient, sky, wall, or soft scene is acceptable; a busy face, hair, hand, product edge, horizon line, hard shadow, or layered scene behind the text makes the copy harder to read in search thumbnails. If copy has to cover a model or a busy scene to fit, call it a layout/material issue, not only a copy issue.
 
 Fix order:
