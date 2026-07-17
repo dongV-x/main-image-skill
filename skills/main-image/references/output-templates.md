@@ -204,6 +204,7 @@ Make visual handoff concrete:
 - say where the product should move;
 - say what to delete;
 - say which copy becomes the badge;
+- when a model needs to appear, place it as a small line above the main copy instead of putting it in the badge;
 - say which structure or part needs a callout;
 - say what must not cover the product;
 - mention bottom-belt or third-party-brand compliance when relevant.

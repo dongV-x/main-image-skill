@@ -143,6 +143,15 @@ Use a two-line main copy when the claim itself is long. For example, split `磁�
 
 Good supplement: short, precise, visually separated. Bad supplement: detail-page sentences, multiple equal badges, or tags that repeat the main copy.
 
+### Model Line And Category Terms
+
+Treat model codes and category traffic terms as identification, not selling-point badges.
+
+- If a model or series name matters for search recognition, put it in a small line above the main copy, such as `CB01` above `相机稳定器斜挎包`. Keep it smaller than the main copy and separate from the badge area.
+- Do not recommend a model code as a selling-point badge by default.
+- Category traffic terms such as `运动相机自拍杆` explain what the product is. Do not put them in a selling-point badge. Use them as the main copy or a plain product-name line only when the buyer needs that category clarification at first glance.
+- Badges should carry a concrete difference or hard fact, such as `磁吸快装`, `双机位`, or `一键开合`.
+
 Ydw calibration: ULANZI and similar mass-market peer brands often accept a bottom-color or capsule selling-point label, commonly in ULANZI brand pink. This is acceptable when it carries one hard point and does not overpower the main copy. FALCAM and JOBY, especially higher-priced listings, should use this label style more cautiously; restrained text, proof-based badges, or no badge often fits better.
 
 If a badge exists, put the secondary point into the badge when possible. If subcopy exists, skip the badge unless the hard point cannot be expressed cleanly in text. Do not make a vague exception for three layers just because the product has many selling points; choose the one point that deserves the first image and move the rest to later images.
@@ -162,6 +171,7 @@ Badge priority:
 3. Points visible or provable in the image.
 
 Avoid vague badges such as "high quality", "multi-scene", "easy shooting", or "professional grade" without proof.
+Do not use category traffic nouns or product model codes as badge copy.
 
 ## Layout
 
