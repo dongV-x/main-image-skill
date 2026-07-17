@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MainImage Skill 新手使用说明</title>
+  <style>
+    :root {
+      --paper: #f5f7f8;
+      --surface: #ffffff;
+      --ink: #17212b;
+      --muted: #66737f;
+      --line: #dbe2e7;
+      --pink: #e40046;
+      --red: #c51d2f;
+      --blue: #2d6f9f;
+      --warm: #fff4e7;
+      --warm-line: #efbf82;
+      --dark: #17212b;
+      --code: #111a22;
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+
+    .page { max-width: 1120px; margin: 0 auto; padding: 44px 28px 72px; }
+    .eyebrow { margin: 0 0 8px; color: var(--pink); font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(30px, 4vw, 46px); line-height: 1.18; letter-spacing: 0; }
+    h2 { margin: 0; font-size: 24px; line-height: 1.35; }
+    h3 { margin: 0; font-size: 18px; line-height: 1.45; }
+    p { margin: 0 0 12px; }
+    a { color: inherit; }
+
+    .lead { max-width: 760px; margin: 18px 0 0; color: #3c4a56; font-size: 19px; }
+    .top-nav {
+      display: flex;
+      gap: 18px;
+      overflow-x: auto;
+      margin: 30px -28px 0;
+      padding: 12px 28px;
+      background: rgba(245, 247, 248, .94);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+    .top-nav a { color: #465562; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .top-nav a:hover { color: var(--pink); }
+
+    section { padding: 42px 0; border-bottom: 1px solid var(--line); }
+    .section-head { display: flex; gap: 18px; align-items: baseline; margin-bottom: 20px; }
+    .section-no { color: var(--pink); font-size: 14px; font-weight: 800; }
+
+    .rule-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+    .rule-grid > div { min-height: 168px; padding: 22px; border-right: 1px solid var(--line); }
+    .rule-grid > div:last-child { border-right: 0; }
+    .rule-grid strong { display: block; margin-bottom: 7px; font-size: 17px; }
+    .rule-grid p { color: var(--muted); font-size: 15px; }
+
+    .warning {
+      margin-top: 20px;
+      padding: 18px 20px;
+      background: var(--warm);
+      border: 1px solid var(--warm-line);
+      border-left: 5px solid #d57a1b;
+      border-radius: var(--radius);
+    }
+    .warning strong { display: block; margin-bottom: 4px; }
+
+    .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .step { padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+    .step-num { display: block; margin-bottom: 8px; color: var(--pink); font-size: 13px; font-weight: 800; }
+    .step p { color: var(--muted); font-size: 15px; }
+
+    .prompt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .prompt-card { padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+    .prompt-card h3 { margin-bottom: 10px; }
+    .prompt-card p { color: var(--muted); font-size: 15px; }
+    pre {
+      margin: 14px 0 0;
+      padding: 16px;
+      overflow-x: auto;
+      color: #e7edf2;
+      background: var(--code);
+      border-radius: 6px;
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      font-size: 13px;
+      line-height: 1.7;
+      white-space: pre-wrap;
+    }
+    code { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+
+    .compact-list { margin: 0; padding-left: 21px; }
+    .compact-list li { margin: 7px 0; }
+    .feedback { max-width: 760px; padding: 20px 22px; background: #eef6fb; border-left: 4px solid var(--blue); }
+    .feedback p { color: #425766; }
+
+    .archive-note {
+      padding: 16px 18px;
+      color: #5b472d;
+      background: #fff9ef;
+      border: 1px solid #f0dbb8;
+      border-radius: var(--radius);
+      font-size: 14px;
+    }
+    .archive-note strong { color: #5b3d17; }
+
+    .case { padding: 32px 0; border-bottom: 1px solid var(--line); }
+    .case:last-child { border-bottom: 0; padding-bottom: 0; }
+    .case-kicker { margin: 0 0 6px; color: var(--pink); font-size: 13px; font-weight: 800; }
+    .case-title { margin-bottom: 20px; }
+    .case-grid { display: grid; grid-template-columns: minmax(250px, .82fr) minmax(0, 1.18fr); gap: 28px; align-items: start; }
+    figure { margin: 0; }
+    figure img, .sketch-image { display: block; width: 100%; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+    figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
+    .case-copy { min-width: 0; }
+    .case-copy > p { color: var(--muted); }
+    .case-prompt { margin-top: 12px; }
+    .case-prompt pre { margin-top: 0; }
+    .history-output { margin-top: 18px; }
+    .history-output h4 { margin: 22px 0 8px; font-size: 16px; }
+    .history-output h4:first-child { margin-top: 0; }
+    .history-output ul, .history-output ol { margin: 7px 0; padding-left: 21px; }
+    .history-output li { margin: 5px 0; }
+    .history-output table { width: 100%; margin: 12px 0; border-collapse: collapse; font-size: 14px; }
+    .history-output th, .history-output td { padding: 9px 10px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .history-output th { background: #f0f4f6; }
+    .quote-code { margin-top: 10px; padding: 12px 14px; color: #253340; background: #f0f4f6; border-left: 3px solid #aebbc5; white-space: pre-wrap; }
+    details { margin-top: 14px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+    summary { padding: 12px 14px; cursor: pointer; font-weight: 750; }
+    details > div { padding: 0 14px 14px; }
+    .current-note { margin-top: 16px; padding: 12px 14px; border-left: 3px solid var(--pink); color: #56636e; background: #fff7f9; font-size: 14px; }
+    footer { padding-top: 28px; color: var(--muted); font-size: 14px; }
+
+    @media (max-width: 760px) {
+      .page { padding: 28px 18px 52px; }
+      .top-nav { margin: 24px -18px 0; padding: 11px 18px; }
+      section { padding: 32px 0; }
+      .rule-grid, .steps, .prompt-grid, .case-grid { grid-template-columns: 1fr; }
+      .rule-grid > div { min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); }
+      .rule-grid > div:last-child { border-bottom: 0; }
+      .section-head { display: block; }
+      .section-no { display: block; margin-bottom: 5px; }
+      h2 { font-size: 22px; }
+      .lead { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="eyebrow">Internal Trial Guide</p>
+      <h1>MainImage Skill 新手使用说明</h1>
+      <p class="lead">给电商运营做搜索主图判断的 Skill。上传真实主图后，它帮你把“这张图到底该怎么改”说清楚，再给一张能和视觉沟通的简化草图。</p>
+    </header>
+
+    <nav class="top-nav" aria-label="页面目录">
+      <a href="#what">它是什么</a>
+      <a href="#use">怎么用</a>
+      <a href="#read">怎么看结果</a>
+      <a href="#cases">真实案例</a>
+    </nav>
+
+    <section id="what">
+      <div class="section-head"><span class="section-no">01</span><h2>它是什么</h2></div>
+      <div class="rule-grid">
+        <div>
+          <strong>审搜索主图</strong>
+          <p>看产品主体、文案、卖点标签、背景、场景和品牌调性，判断哪些该保留，哪些会拖累搜索小图。</p>
+        </div>
+        <div>
+          <strong>做主图方向</strong>
+          <p>还没有图时，也能先帮你筛主卖点、文案方向、需要准备什么素材，再给布局思路。</p>
+        </div>
+        <div>
+          <strong>给视觉一张草图</strong>
+          <p>草图会标出产品主次、文案区、标签或副文案的位置。它是沟通稿，不是最终设计稿。</p>
+        </div>
+      </div>
+      <div class="warning">
+        <strong>它不是一步到位的生图 Skill。</strong>
+        它不会直接替你生成一张可上架的精细主图。它先帮你把主图策略想清楚，产出一份能落地的评审或策划结果，再用低成本草图让运营和视觉对齐。需要最终成图时，仍要由设计、美工或专门的生图流程完成。
+      </div>
+    </section>
+
+    <section id="use">
+      <div class="section-head"><span class="section-no">02</span><h2>最简单怎么用</h2></div>
+      <div class="steps">
+        <article class="step">
+          <span class="step-num">第 1 步</span>
+          <h3>先装一次</h3>
+          <p>团队成员把 Skill 安装到自己的 Codex 或 Agent 环境。安装好后，重新开一个对话即可调用。</p>
+        </article>
+        <article class="step">
+          <span class="step-num">第 2 步</span>
+          <h3>上传图，再补基础信息</h3>
+          <p>品牌、产品、当前主推卖点最重要。补充资料和素材限制不知道就写“暂无”或“不确定”。</p>
+        </article>
+        <article class="step">
+          <span class="step-num">第 3 步</span>
+          <h3>先看结论，再追问</h3>
+          <p>不要只看单条建议。重点看最后的整体改法和草图；有素材限制或不同判断，再继续补充。</p>
+        </article>
+      </div>
+
+      <div class="prompt-grid" style="margin-top: 18px;">
+        <article class="prompt-card">
+          <h3>已有主图：用来评审</h3>
+          <p>上传主图后，把下面这段一起发。空着的字段可以不填。</p>
+          <pre>用 main-image Skill 评审这张搜索主图。
+品牌：
+产品：
+当前主推卖点：
+补充资料：
+素材限制：不确定</pre>
+        </article>
+        <article class="prompt-card">
+          <h3>还没有主图：先做策划</h3>
+          <p>上传白底图、渲染图或场景素材也可以。没有素材时，它会先告诉你该找什么。</p>
+          <pre>用 main-image Skill 做主图策划。
+品牌：
+产品：
+类目/搜索词：
+目标人群：
+主推卖点：
+副卖点：
+现有素材：
+价格/定位：
+补充资料：</pre>
+        </article>
+      </div>
+
+      <div class="prompt-grid" style="margin-top: 18px;">
+        <article class="prompt-card">
+          <h3>安装参考</h3>
+          <p>熟悉命令的同事可以按下面安装；不熟悉时，直接把仓库地址发给自己的 Agent，让它完成安装。</p>
+          <pre>git clone https://github.com/dongV-x/main-image-skill.git
+cp -R main-image-skill/skills/main-image ~/.codex/skills/main-image</pre>
+        </article>
+        <article class="prompt-card">
+          <h3>补充信息怎么写更有用</h3>
+          <ul class="compact-list">
+            <li>这个型号是不是老爆款、新升级或有搜索知名度</li>
+            <li>主要卖给谁，例如专业摄影、桌面直播、女性日常拍摄</li>
+            <li>素材能不能重排，还是只能改字、裁切、局部处理</li>
+            <li>你最想保留的卖点或场景是什么</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="read">
+      <div class="section-head"><span class="section-no">03</span><h2>拿到结果后，重点看什么</h2></div>
+      <ul class="compact-list">
+        <li><strong>一句话结论：</strong>先抓这张图最大的优点或问题。</li>
+        <li><strong>保留项：</strong>不是每张图都推倒重来，先确认哪些素材、场景、结构值得留。</li>
+        <li><strong>建议改法：</strong>看它有没有说清产品怎么放、文案怎么写、哪些卖点移到后图。</li>
+        <li><strong>最后建议示例和草图：</strong>这是你给视觉沟通时最有用的一部分。草图只负责让人看懂布局关系，不负责交付最终成图。</li>
+      </ul>
+      <div class="feedback">
+        <strong>觉得它判断错了，直接这样追问：</strong>
+        <p style="margin-top: 8px;">“我不认可这里。我的判断是……，原因是……；这张图的素材其实可以 / 不可以……。请按这个条件重新给我一版整体改法和草图。”</p>
+        <p style="margin-bottom: 0;">这比重新开一个空白对话更有用，因为它能带着刚才的图片和判断继续改。</p>
+      </div>
+    </section>
+
+    <section id="cases">
+      <div class="section-head"><span class="section-no">04</span><h2>真实测试案例</h2></div>
+      <div class="archive-note">
+        <strong>说明：</strong>下面保留的是当时真实测试的原始提问和完整评审结论，方便新手理解“输入什么，能拿到什么”。它们是历史记录，不是固定模板。Skill 后来已继续迭代，例如首图默认采用“主文案单独表达 / 主文案 + 副文案 / 主文案 + 标签”三选一，不再默认堆三层文字。
+      </div>
+
+      <article class="case">
+        <p class="case-kicker">案例 01 · 优篮子</p>
+        <h3 class="case-title">MT44 二代相机支架：素材受限时，先改什么</h3>
+        <div class="case-grid">
+          <figure>
+            <img src="examples/assets/mt44-search-main-image.png" alt="MT44 二代相机支架历史搜索主图">
+            <figcaption>当时上传的搜索主图。历史临时路径已失效，这里已恢复为仓库内图片。</figcaption>
+          </figure>
+          <div class="case-copy">
+            <p>这个案例的重点不是“强行重排”，而是判断合成素材已经比较完整时，应该先从文案层级和局部标识下手。</p>
+            <div class="case-prompt"><pre>用 main-image Skill 评审这张搜索主图。
+品牌：优篮子
+产品：相机支架
+当前主推卖点：MT44升级（手机相机双机位、丢丢杆、四脚）
+补充资料：MT44一代是一个有热度的，有搜索知名度的老爆款
+素材限制：不确定 / 一体渲染只能裁切改文案 / 有单独产品素材可重排</pre></div>
+            <div class="history-output">
+              <h4>历史原始评审结论</h4>
+              <p><strong>dongV，结论：</strong>这张主图整体可用，方向也对。它最大的问题不是产品展示，而是左侧文案层级有点粗，“新升级！”太大，反而把 MT44 二代这个真正有价值的搜索资产压住了。</p>
+              <h4>素材可动性判断</h4>
+              <p>我会按“素材受限版”处理。岩石地面、两个支架、阴影和高度标识已经融合得比较完整，不建议默认大挪产品位置。主方案应优先改文案层级、标签和局部标识。</p>
+              <h4>适配判断</h4>
+              <table><thead><tr><th>项</th><th>判断</th><th>依据</th></tr></thead><tbody>
+                <tr><td>主体清楚</td><td>通过</td><td>两个形态都能看出是支架，右侧 1.5M 说明落地高度</td></tr>
+                <tr><td>点击理由</td><td>通过</td><td>MT44 二代、双机位、落地四脚、1.5M 都是实卖点</td></tr>
+                <tr><td>文案准确</td><td>基本通过</td><td>“MT44二代”很重要，因为一代有热度</td></tr>
+                <tr><td>文案布局</td><td>有风险</td><td>“新升级！”占太大，标签两条也偏重</td></tr>
+                <tr><td>场景素材</td><td>通过</td><td>岩石地面能支撑户外、落地、稳定感</td></tr>
+                <tr><td>卖点堆砌</td><td>轻微</td><td>两条标签都是真卖点，但第二条“落地丢丢杆四脚架”塞得太多</td></tr>
+                <tr><td>品牌感</td><td>通过</td><td>蓝底、户外岩石、黑粉结构，符合优篮子</td></tr>
+                <tr><td>合规</td><td>有小风险</td><td>中间设备上有 “OSMO” 字样，建议隐藏或弱化第三方 logo</td></tr>
+              </tbody></table>
+              <h4>保留项</h4>
+              <ul><li>保留 <code>MT44 二代</code>，这是这张图最值钱的信息。</li><li>保留右侧 <code>1.5M</code>，用户一眼能懂高度。</li><li>保留双形态展示：中间双机位，右侧落地高度。</li><li>保留两条粉色标签也可以，但要让它们更短。</li></ul>
+              <h4>主要问题</h4>
+              <ol><li><code>新升级！</code>太抢。老爆款升级是好信息，但真正能承接搜索心智的是 <code>MT44 二代</code>，不是“新升级”这三个字。</li><li>第二条标签太挤。<code>落地丢丢杆四脚架</code>把形态、昵称、结构全塞一起，小图里不容易读。建议改成更硬的利益点。</li><li>第三方 logo 要处理。中间小设备露出 <code>OSMO</code>，如果只是道具，建议把 logo 去掉或模糊，避免后续合规麻烦。</li></ol>
+              <h4>修改优先级</h4>
+              <ol><li>把 <code>新升级！</code>降级成小标题。</li><li>主文案改成突出 <code>MT44 二代支架</code>。</li><li>第二条标签改短，优先讲 <code>1.5M 落地四脚架</code>。</li><li>处理中间设备上的 <code>OSMO</code> 字样。</li></ol>
+              <h4>最后建议示例</h4>
+              <p>素材受限情况下，建议这样改：</p>
+              <div class="quote-code">新升级
+MT44 二代支架
+
+手机 / 相机双机位
+1.5M 落地四脚架</div>
+              <p>布局保留原图：左侧文案区不动大结构，右侧两个支架形态不大挪。把 <code>新升级</code>缩小，<code>MT44 二代支架</code>做最大主标题；右侧 <code>1.5M</code>加一点描边或阴影，保证搜索小图也能读到。如果后续确认有分层素材，可以再把中间双机位支架略放大一点，让“双机位”更明显。但这不是第一优先级。</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <p class="case-kicker">案例 02 · 优篮子</p>
+        <h3 class="case-title">低价便携磁吸支架：多形态可以展示，但不能把首图做成卖点清单</h3>
+        <div class="case-grid">
+          <figure>
+            <img src="examples/assets/ulanzi-magnetic-stand-search-main-image.png" alt="优篮子低价便携磁吸支架历史搜索主图">
+            <figcaption>当时上传的搜索主图。</figcaption>
+          </figure>
+          <div class="case-copy">
+            <p>这个案例适合看“产品本身并不差，但文字和产品形态都想讲太多”时，Skill 会怎么收主次。</p>
+            <div class="case-prompt"><pre>用 main-image Skill 评审这张搜索主图。
+品牌：优篮子
+产品：磁吸支架
+当前主推卖点：多形态、磁吸、便携
+补充资料：主打相对低价点的便携手机磁吸支架</pre></div>
+            <div class="history-output">
+              <h4>历史原始评审结论</h4>
+              <p><strong>dongV，结论：</strong>这张有点击感，但信息有点贪多。主图方向成立，问题主要在左侧三条标签和右侧产品数量太满。</p>
+              <h4>适配判断</h4>
+              <ul><li><strong>品牌/产品适配：</strong>适合优篮子低价便携款，颜色多、形态多，有消费级点击感。</li><li><strong>搜索场景适配：</strong>能看出是手机磁吸支架，但小图里左侧文案太重，右侧产品也比较散。</li><li><strong>用户理解风险：</strong>中等。用户能看懂品类，但不一定能立刻记住最核心卖点。</li><li><strong>合规风险：</strong>无明显风险。手机无 logo，不需要提示。</li></ul>
+              <h4>核心诊断</h4>
+              <table><thead><tr><th>项</th><th>判断</th><th>依据</th></tr></thead><tbody>
+                <tr><td>主体清楚</td><td>风险</td><td>产品很多，展开、折叠、颜色都在讲，缺一个最强主形态</td></tr>
+                <tr><td>点击理由</td><td>通过</td><td>便携、磁吸、多颜色、多形态都能带点击</td></tr>
+                <tr><td>文案准确</td><td>基本通过</td><td>“超薄强磁够稳”成立，“出门带它？”有便携感</td></tr>
+                <tr><td>文案布局</td><td>风险</td><td>主文案很大，下面 3 条粉色标签又继续抢</td></tr>
+                <tr><td>场景素材</td><td>通过</td><td>阶梯台面和多形态展示能支撑产品</td></tr>
+                <tr><td>卖点堆砌</td><td>明显</td><td>三条标签同时出现，等于又讲磁吸、质感、阻尼</td></tr>
+                <tr><td>品牌感</td><td>基本通过</td><td>颜色丰富但不算低档，适合低价便携款</td></tr>
+                <tr><td>合规</td><td>通过</td><td>无第三方 logo 风险</td></tr>
+              </tbody></table>
+              <h4>保留项</h4>
+              <ul><li>保留“出门带它”这个便携方向。</li><li>保留多颜色和多形态，它对低价便携款有吸引力。</li><li>保留右上展开形态，但要让它成为主视觉。</li></ul>
+              <h4>主要问题</h4>
+              <ul><li>三条粉色标签太多。搜索小图里用户不会逐条读完，只会觉得左边很满。</li><li>“质感强不廉价”不建议放首图。低价款可以表达质感，但直接写“不廉价”，反而提醒用户它可能廉价。</li><li>右侧产品数量多，能表达多形态，但主次不够。建议保留一个展开主形态，底部保留 2-3 个折叠色彩款做补充。</li></ul>
+              <h4>修改优先级</h4>
+              <ol><li>三条标签缩成一条。</li><li>右侧产品收主次，展开形态最大，折叠色彩款降低层级。</li><li>主文案去掉问号，语气更干净。</li></ol>
+              <h4>最后建议示例</h4>
+              <p>建议这样改：</p>
+              <div class="quote-code">出门带它
+超薄磁吸支架
+
+双面磁吸 / 阻尼够稳</div>
+              <p>画面保留现在的灰色台阶和多颜色产品，但右上展开款做最大主视觉；底部只留 2-3 个折叠色彩款，表达“多色、便携、可折叠”。删掉“质感强不廉价”和“阻尼强不松动”两条大标签，不要把首图做成卖点清单。</p>
+              <div class="current-note"><strong>当前规则补充：</strong>这个是早期测试原文。现在首图默认只选“主文案单独表达 / 主文案 + 副文案 / 主文案 + 标签”其中一种结构，避免主文案、副文案、标签同时堆在一起。</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <p class="case-kicker">案例 03 · 小隼 / FALCAM</p>
+        <h3 class="case-title">F38 快装套件：专业配件首图，怎么把“结构价值”讲出来</h3>
+        <div class="case-grid">
+          <figure>
+            <img src="examples/assets/falcam-f38-search-main-image.png" alt="FALCAM F38 快装套件历史搜索主图">
+            <figcaption>当时上传的搜索主图。</figcaption>
+            <img class="sketch-image" style="margin-top: 14px;" src="examples/assets/falcam-f38-review-sketch.svg" alt="当时输出的 F38 快装套件简化草图">
+            <figcaption>当时输出的简化草图。它只说明文案、产品、结构标注和颜色信息的关系，不是成品图。</figcaption>
+          </figure>
+          <div class="case-copy">
+            <p>这个案例适合看专业摄影配件的判断逻辑：系统名、结构和适配关系，往往比通用广告词更重要。</p>
+            <div class="case-prompt"><pre>用 main-image Skill 评审这张搜索主图。
+品牌：小隼 / FALCAM
+产品：快装套件
+当前主推卖点：多螺孔
+补充资料：F38系列的，防偏转，内置挂耳孔
+素材限制：不确定</pre></div>
+            <div class="history-output">
+              <h4>历史原始评审结论</h4>
+              <p><strong>dongV，</strong>这张整体可用，但小隼的“专业价值”还没打透。</p>
+              <h4>一句话结论</h4>
+              <p>这张图产品清楚、品牌感不差，但现在更像“告诉你这是 F38 多孔套件”，还没把专业用户最关心的“防偏转、多螺孔、挂耳孔到底解决什么”讲清楚。</p>
+              <h4>核心判断</h4>
+              <table><thead><tr><th>项</th><th>判断</th><th>依据</th></tr></thead><tbody>
+                <tr><td>主体清楚</td><td>通过</td><td>产品够大，材质和结构清楚</td></tr>
+                <tr><td>点击理由</td><td>中等</td><td>F38 是有效专业识别，但“多孔”还不够强</td></tr>
+                <tr><td>文案</td><td>可改</td><td>“F38多孔快装套件”清楚，但没把“防偏转”带出来</td></tr>
+                <tr><td>背景</td><td>通过</td><td>干净，不影响阅读</td></tr>
+                <tr><td>卖点堆砌</td><td>轻微</td><td>双色、SKU、两色产品都在首图，信息有点散</td></tr>
+                <tr><td>品牌感</td><td>基本符合小隼</td><td>克制、硬朗，没有优篮子式促销感</td></tr>
+                <tr><td>合规</td><td>无明显风险</td><td>没有第三方主机或品牌问题</td></tr>
+              </tbody></table>
+              <h4>保留项</h4>
+              <ul><li><code>F38</code> 要保留，这是小隼专业用户能识别的系统资产。</li><li>黑色产品的角度不错，结构感强。</li><li>背景干净，整体不廉价。</li><li>不用粉色标签，这点对小隼是对的。</li></ul>
+              <h4>主要问题</h4>
+              <ol><li><strong>“多孔”没有被视觉证明得很强。</strong> 搜索里用户看小图，能看到这是快装件，但未必能一眼看出“多螺孔”的价值。既然补充了防偏转、内置挂耳孔，这些反而更像专业用户会在意的购买理由。</li><li><strong>双色信息占了首图注意力。</strong> 双色可选可以留，但不应该和核心卖点平级。现在下方紫色产品很大，会让用户分心：到底卖颜色，还是卖结构功能？</li><li><strong>SKU 不建议放首图。</strong> SKU 对内部管理有用，但对搜索点击帮助弱，占了首图信息位。</li></ol>
+              <h4>建议改法</h4>
+              <ul><li>主文案改成：<code>F38 防偏转快装套件</code></li><li>补充信息用克制小字或细线标注：<code>多螺孔位 / 内置挂耳孔</code></li><li>右侧保留黑色产品做主视觉，放大一点。</li><li>紫色不要做第二个大主体，改成小色块或小缩略：<code>黑 / 紫可选</code></li><li>删除 SKU。</li><li>如果素材允许，加一个很轻的线框或圆点标注螺孔位置，别做大红箭头。</li></ul>
+              <h4>最后建议示例</h4>
+              <p>左侧保留 FALCAM logo，主文案写 <code>F38 防偏转快装套件</code>。下面只放一行克制补充：<code>多螺孔位｜内置挂耳孔</code>。右侧用黑色产品作为唯一大主体，角度要能看到顶部螺孔和锁扣结构。右下角用两个小圆点表示黑色、紫色可选，不再放大紫色产品，也不放 SKU。</p>
+              <details><summary>查看当时原始 SVG 草图代码</summary><div><pre>&lt;svg width="420" height="420" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;rect width="420" height="420" fill="#f3f3f5"/&gt;
+  &lt;rect x="38" y="34" width="88" height="26" rx="6" fill="#c9151e"/&gt;
+  &lt;text x="52" y="52" font-size="16" fill="white" font-family="Arial" font-weight="700"&gt;FALCAM&lt;/text&gt;
+  &lt;text x="38" y="120" font-size="42" fill="#000" font-family="Arial" font-weight="800"&gt;F38&lt;/text&gt;
+  &lt;text x="38" y="170" font-size="32" fill="#000" font-family="Arial" font-weight="800"&gt;防偏转快装套件&lt;/text&gt;
+  &lt;text x="40" y="205" font-size="15" fill="#333" font-family="Arial"&gt;多螺孔位｜内置挂耳孔&lt;/text&gt;
+  &lt;!-- 右侧产品、结构标注、双色圆点省略，页面上方已渲染完整草图。 --&gt;
+&lt;/svg&gt;</pre></div></details>
+              <div class="current-note"><strong>当前规则补充：</strong>小隼 / FALCAM 不是“不能用标签”。标签可以有，但应该是短、硬、克制的专业信息，不能像促销胶囊一样抢主视觉。</div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>Skill 仓库：<a href="https://github.com/dongV-x/main-image-skill">github.com/dongV-x/main-image-skill</a></p>
+      <p>这份页面用于内部试用。案例图片已从历史记录恢复为仓库内资源；后续新增案例时，优先把原图、输入信息和最终输出一起归档。</p>
+    </footer>
+  </main>
+</body>
+</html>

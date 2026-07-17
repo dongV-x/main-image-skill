@@ -1,0 +1,26 @@
+<svg width="420" height="420" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="420" fill="#f3f3f5"/>
+  <rect x="38" y="34" width="88" height="26" rx="6" fill="#c9151e"/>
+  <text x="52" y="52" font-size="16" fill="white" font-family="Arial, sans-serif" font-weight="700">FALCAM</text>
+
+  <text x="38" y="120" font-size="42" fill="#000" font-family="Arial, sans-serif" font-weight="800">F38</text>
+  <text x="38" y="170" font-size="32" fill="#000" font-family="Arial, sans-serif" font-weight="800">防偏转快装套件</text>
+  <text x="40" y="205" font-size="15" fill="#333" font-family="Arial, sans-serif">多螺孔位｜内置挂耳孔</text>
+
+  <g transform="translate(235 120)">
+    <polygon points="35,0 120,28 96,155 0,132" fill="#222"/>
+    <polygon points="45,18 105,36 86,120 18,106" fill="#333"/>
+    <circle cx="64" cy="62" r="14" fill="#d9d9d9"/>
+    <circle cx="45" cy="112" r="9" fill="#111" stroke="#777"/>
+    <rect x="-8" y="55" width="22" height="82" rx="8" fill="#444"/>
+    <rect x="102" y="64" width="20" height="70" rx="8" fill="#555"/>
+  </g>
+
+  <line x1="278" y1="236" x2="230" y2="260" stroke="#666" stroke-width="1"/>
+  <circle cx="278" cy="236" r="5" fill="#666"/>
+  <text x="142" y="267" font-size="13" fill="#333" font-family="Arial, sans-serif">螺孔位</text>
+
+  <text x="285" y="350" font-size="15" fill="#333" font-family="Arial, sans-serif">双色可选</text>
+  <circle cx="292" cy="374" r="7" fill="#000"/>
+  <circle cx="322" cy="374" r="7" fill="#7668a5"/>
+</svg>
