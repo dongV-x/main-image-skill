@@ -161,18 +161,39 @@
     <header>
       <p class="eyebrow">Internal Trial Guide</p>
       <h1>MainImage Skill 新手使用说明</h1>
-      <p class="lead">给电商运营做搜索主图判断的 Skill。上传真实主图后，它帮你把“这张图到底该怎么改”说清楚，再给一张能和视觉沟通的简化草图。</p>
+      <p class="lead">把 dongV 长期做搜索主图的判断标准沉淀成 Skill，让团队上传真实主图后，能快速拿到一份接近“dongV 会怎么建议”的评审、整体改法和布局草图。</p>
     </header>
 
     <nav class="top-nav" aria-label="页面目录">
+      <a href="#origin">为什么做</a>
       <a href="#what">它是什么</a>
       <a href="#use">怎么用</a>
       <a href="#read">怎么看结果</a>
       <a href="#cases">真实案例</a>
     </nav>
 
+    <section id="origin">
+      <div class="section-head"><span class="section-no">01</span><h2>为什么做这个 Skill</h2></div>
+      <p>主图审核很依赖运营经验。以前大家各自拿图片去问 AI，AI 不知道你们真正重视什么：搜索小图里产品要先看清、文案要说具体、卖点不能想讲什么就全塞上、优篮子和小隼也不能套同一套表达。</p>
+      <p>这个 Skill 就是把 <strong>dongV 对搜索主图的判断标准</strong>写成固定规则。它不是代替运营拍板，而是让团队先快速拿到一份有依据、能和视觉继续讨论的“dongV 的建议”。</p>
+      <div class="rule-grid" style="margin-top: 20px;">
+        <div>
+          <strong>减少重复解释</strong>
+          <p>不用每次重新告诉 AI 什么是搜索主图、为什么产品主体和文案层级重要。</p>
+        </div>
+        <div>
+          <strong>把判断说出原因</strong>
+          <p>不只说“这里不好”，还会回到用户搜索、快速滑动和点击判断的真实场景解释为什么。</p>
+        </div>
+        <div>
+          <strong>方便交给视觉执行</strong>
+          <p>把零散意见收成一份整体改法，明确产品、文案、卖点和素材各自该怎么处理。</p>
+        </div>
+      </div>
+    </section>
+
     <section id="what">
-      <div class="section-head"><span class="section-no">01</span><h2>它是什么</h2></div>
+      <div class="section-head"><span class="section-no">02</span><h2>它是什么，会输出什么</h2></div>
       <div class="rule-grid">
         <div>
           <strong>审搜索主图</strong>
@@ -183,18 +204,39 @@
           <p>还没有图时，也能先帮你筛主卖点、文案方向、需要准备什么素材，再给布局思路。</p>
         </div>
         <div>
-          <strong>给视觉一张草图</strong>
-          <p>草图会标出产品主次、文案区、标签或副文案的位置。它是沟通稿，不是最终设计稿。</p>
+          <strong>默认输出 SVG 简化草图</strong>
+          <p>评审和策划默认都会生成一张 1:1 SVG 草图，标出产品主次、文案区、标签或副文案的位置。它是沟通稿，不是最终设计稿。</p>
         </div>
       </div>
       <div class="warning">
         <strong>它不是一步到位的生图 Skill。</strong>
-        它不会直接替你生成一张可上架的精细主图。它先帮你把主图策略想清楚，产出一份能落地的评审或策划结果，再用低成本草图让运营和视觉对齐。需要最终成图时，仍要由设计、美工或专门的生图流程完成。
+        它不会直接替你生成一张可上架的精细主图。它先帮你把主图策略想清楚，产出一份能落地的评审或策划结果，再默认生成一张低成本 SVG 草图，让运营和视觉对齐。需要最终成图时，仍要由设计、美工或专门的生图流程完成。
+      </div>
+      <div class="feedback" style="margin-top: 18px;">
+        <strong>SVG 草图是什么？</strong>
+        <p style="margin: 8px 0 0;">它是一张轻量的布局示意图，不是用文字描述“产品放右边、文案放左边”。你会直接看到大致背景、产品区域、文案内容、标签或副文案和视觉重心。它的作用是让你能把报告交给视觉：这张图准备怎么改，一眼能对上。</p>
+      </div>
+      <div class="prompt-grid" style="margin-top: 18px;">
+        <article class="prompt-card">
+          <h3>一次评审的实际交付</h3>
+          <ul class="compact-list">
+            <li>一句话结论和核心判断</li>
+            <li>保留什么、优先改什么</li>
+            <li>推荐文案和卖点去向</li>
+            <li>一份整体改法</li>
+            <li><strong>一张默认生成的 SVG 简化草图</strong></li>
+          </ul>
+        </article>
+        <article class="prompt-card">
+          <h3>实际 SVG 草图示例</h3>
+          <img class="sketch-image" src="examples/assets/falcam-f38-review-sketch.svg" alt="FALCAM F38 快装套件 SVG 简化草图示例">
+          <p style="margin: 10px 0 0;">这就是报告会生成的草图类型：文案层级、产品主视觉、结构标注和颜色信息已经摆在同一张图上，方便直接和视觉对接。</p>
+        </article>
       </div>
     </section>
 
     <section id="use">
-      <div class="section-head"><span class="section-no">02</span><h2>最简单怎么用</h2></div>
+      <div class="section-head"><span class="section-no">03</span><h2>最简单怎么用</h2></div>
       <div class="steps">
         <article class="step">
           <span class="step-num">第 1 步</span>
