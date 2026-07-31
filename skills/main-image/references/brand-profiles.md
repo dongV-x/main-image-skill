@@ -39,6 +39,7 @@ Layout:
 - use one brand-pink capsule/color-block badge to supplement 1-2 short hard points when useful;
 - two badge lines are acceptable only when both points matter and the layout stays clean;
 - no badge is also acceptable if the main copy and product already carry the click reason;
+- 消费级、多颜色产品可以保留 2～3 个低权重辅助色款或形态来表达选择感、便携或多形态，但必须有一个明显放大的主形态；不要为了“干净”删成只剩一个颜色；
 - do not prefer top-center copy if it pushes the product down;
 - bottom delivery/brand belt is a real constraint. Do not judge the belt itself, but check whether product or key copy is compressed by it.
 

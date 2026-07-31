@@ -139,9 +139,11 @@ First-image copy has a fixed text budget. Choose one of these three structures b
 
 Never use `main copy + plain subcopy + badge` by default. Three text layers make a search thumbnail feel busy even when each sentence is short. When the review says to reduce copy, remove one layer instead of shortening all three.
 
+The model line is separate from those text layers and contains only the exact model, such as `MA60`, `F38`, `MT44`, or `MT55 Mini`. Never append a category or product noun such as `手机支架`, `磁吸支架`, `快装底座`, `套件`, or `自拍杆`. Leave it blank when the model is not clear.
+
 Use a two-line main copy when the claim itself is long. For example, split `磁吸随手拍 / 一支搞定多形态` as one visual statement; do not add a third `自拍杆 / 三脚架` badge unless that hard fact is more important than the second line. Put the displaced point on a later image.
 
-Good supplement: short, precise, visually separated. Bad supplement: detail-page sentences, multiple equal badges, or tags that repeat the main copy.
+When a multi-form product uses the headline to express portability, storage, or use result, keep one evidence-backed multi-form point as the only tag. If the headline already directly says `一支多形态`, do not repeat `多形态支撑` as a tag. Good supplement: short, precise, visually separated. Bad supplement: detail-page sentences, multiple equal badges, or tags that repeat the main copy.
 
 ### Model Line And Category Terms
 

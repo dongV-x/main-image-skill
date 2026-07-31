@@ -4,4 +4,6 @@ __pycache__/
 .env
 .venv/
 node_modules/
-
+.netlify/
+tmp/
+index-*-preview.html

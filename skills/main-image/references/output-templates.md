@@ -11,7 +11,9 @@ For Chinese operator reports, use `stop-slop` style:
 - avoid vague words such as "优化构图", "增强质感", "提升点击率" unless paired with a concrete action;
 - explain why a problem hurts search behavior when the operator may not agree;
 - after separate diagnosis, always give one recommended overall revision example so the operator can picture the final image.
+- 型号行只能填写纯型号，例如 `MA60`、`F38`、`MT44`、`MT55 Mini`；不得追加“手机支架”“快装底座”等产品主词。看不清或没有明确型号时留空。
 - before giving recommended copy, select and name one structure: `主文案单独表达`、`主文案 + 副文案`、or `主文案 + 标签`. Do not output all three layers together. A two-line main copy still counts as one main copy block.
+- use `主文案 + 标签` when the headline gives the use result or scene and one independent, important, evidence-backed selling point still needs a short supplement. 多形态卖点已决定保留，就必须进入 A 版主文案或唯一标签；only use `主文案单独表达` when the headline already covers it and a tag would repeat it.
 - give two usable final copy options by default. Mark one as `优先推荐`; make the other a real alternative angle or wording. Keep both within the selected structure, then use the `优先推荐` option in the final overall revision example and the one default sketch.
 - keep the default review concise: usually 6-8 sections max. Do not output every possible template block unless the user asks for a full report.
 - include one lightweight visual sketch by default for reviews and planning reports, including planning reports without an input image. The sketch should look like a simplified main image: background blocks, product silhouette/placeholder shapes, copy, badges, and visual weight. If the platform can render SVG, use a rendered SVG sketch. If the platform shows raw code, keep the SVG short and clearly labeled as a renderable artifact. Do not replace the sketch with only a layout table or pure text wireframe.
@@ -58,8 +60,8 @@ Use this by default for normal main-image reviews. It should feel like an experi
 
 **推荐文案**
 - 文案结构：[主文案单独表达 / 主文案 + 副文案 / 主文案 + 标签]
-- A｜优先推荐：主文案 [...；需要时可分 2 行，但两行必须表达同一个主锤]；副文案或标签 [...；只填选中的一项，没有则写“无”]
-- B｜备选：主文案 [...]; 副文案或标签 [...；只填选中的一项，没有则写“无”]
+- A｜优先推荐：型号行 [...；只填纯型号，没有则留空]；主文案 [...；需要时可分 2 行，但两行必须表达同一个主锤]；副文案或标签 [...；只填选中的一项，没有则写“无”]
+- B｜备选：型号行 [...；必须与 A 为同一纯型号]；主文案 [...]; 副文案或标签 [...；只填选中的一项，没有则写“无”]
 - 不建议写：[...]
 
 **卖点取舍**
