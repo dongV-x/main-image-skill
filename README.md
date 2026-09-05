@@ -8,6 +8,16 @@ MainImage 是一个给电商搜索主图用的 Agent Skill。
   <img src="./assets/readme/hero.svg" width="100%" alt="MainImage：用产品事实和搜索缩略图证据判断主图。">
 </p>
 
+<p align="center">
+  <img src="./assets/readme/showcase.svg" width="100%" alt="MainImage 的评审路径：看主体、找点击理由、改表达、过合规。">
+</p>
+
+## 一眼看懂
+
+| 输入 | 判断 | 交付 |
+|---|---|---|
+| 主图、产品事实、详情页卖点或竞品图 | 主体、点击理由、文案、场景、素材与合规 | 运营能理解、设计能执行的修改优先级和方向 |
+
 你把主图、产品信息、详情页卖点或竞品图交给 Agent，再让它调用 `$main-image`。它会按一套固定规则判断这张图哪里能保留、哪里会影响点击、文案该怎么改、视觉应该怎么接。
 
 它现在最适合这类场景：
