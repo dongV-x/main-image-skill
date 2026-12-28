@@ -71,18 +71,13 @@ This section is the compact authority for product execution. The reference files
 
 不要默认叠加主文案、副文案和标签。主文案可以分两行，但两行仍是一条主文案。标签通常 1 个，建议 4～8 个汉字，必须补充主文案尚未表达的信息；不得与主文案换词重复，也不得带促销堆叠感。
 
-当多形态或多功能本身是重要购买理由，而且主文案主要表达便携、收纳、使用结果或核心场景时，默认使用 `主文案 + 一个标签`。多形态卖点已决定保留，就必须进入 A 版主文案或唯一标签；只有主文案已经直接表达多形态，再加标签会重复时，才允许 `主文案单独表达`。不得为了形式简洁把已保留的重要卖点从最终文案中删掉。
+当多形态或多功能本身是重要购买理由，而且主文案主要表达便携、收纳、使用结果或核心场景时，默认使用 `主文案 + 一个标签`。多形态卖点已决定保留，就必须进入推荐稿的主文案或唯一标签；只有主文案已经直接表达多形态，再加标签会重复时，才允许 `主文案单独表达`。不得为了形式简洁把已保留的重要卖点从最终文案中删掉。
 
 文案必须具体。避免仅写“全能随行”“形态百变”“三合一”“质感强不廉价”等不能让用户理解真实差异的广告词。参数、强度、兼容、效果和包含关系没有证据时，不得写成确定结论。
 
-评审和策划默认给两套真实可用文案：
+需要改文案时，先选一版最合适的成稿。需要 A/B 时，A 为优先推荐，B 换一个有依据的角度，不能只换近义词。整体改法和草图沿用推荐稿的文字和布局，不另加一层文案。
 
-- A：`优先推荐`
-- B：同一判断下的真实替代方向，不是换几个近义词凑数
-
-凡是在 assumptions、diagnostics、sellingPoints.move 或 avoid 中被判为缺证据、风险或应移出首图的声明，不得再次出现在 A/B 推荐文案、supportText 或 layout 中。若保留中性的产品属性词，必须去掉未证明的强度、范围和效果修饰。
-
-最终整体建议和唯一默认草图使用 A。若 A 选择“主文案单独表达”，草图不得再擅自添加副文案或标签。
+凡是判断为缺证据、有风险或应移出首图的声明，都不能写回推荐文案、标签或布局。可保留已证实的产品属性，去掉没有依据的强度、范围和效果修饰。
 
 ### 6. Scene, brand and layout boundaries
 
@@ -94,25 +89,24 @@ This section is the compact authority for product execution. The reference files
 - 文案背后和整体背景要干净。避免台阶硬边、杂色、产品轮廓或细节图穿过文字。
 - 品牌调性、价格定位、目标人群和搜索词会改变表达方式，但不能推翻产品事实和证据边界。
 - 评审现有主图时，优先保留已经有效的背景、台面、色彩和产品素材，只调整主次与信息；局部能修好时，不要机械建议重做成空白棚拍。
-- 先给合理的最佳目标；素材确实受限时，再给一条裁切、缩放、删文案、合并标签和局部清理的可执行备选。不要默认画两张草图。
+- 先判断理想改法。对方说了哪些不能动，直接给限制内能做的一版。实在做不到时，再说明缺什么素材。
 
-### 7. Output contract
+### 7. Reply to the operator
 
-Review output order:
+用对方的语言，中文就按运营在工作群里给美工发改图意见的口吻写。用户指定的范围、格式和数量优先。
 
-`summary → diagnostics → keep → issues → actions → copy → sellingPoints → direction → layout`
+**评审现有主图**默认按下面顺序交付。先按第 2 节检查九项，再读 `references/output-templates.md` 的「核心诊断」和「布局草图」。
 
-Planning output order:
+1. 一句话说能不能用、最影响买家看图的是什么。图能用就直说，不凑问题。
+2. **核心诊断**：一张八行简表，列为「项｜判断｜依据」。每行只说一件看得见或能核对的事，改法留在表后。
+3. **给美工的改法**：按重要性写 1～3 条，通常合计约 100 字，每条一两句，能直接转发。表里已经列过的风险，不再逐条复述。说具体位置、删留和做法，必要时顺带一句原因。需要换字就直接给一版上图文案。已说整组替换就别再列旧词清单。没有要改的就省略这段。
+4. **布局草图**：默认附一张与推荐稿一致的 1:1 可视化草图。可直接沿用的图按原布局画。不要等用户再问。
 
-`readiness → productCard → audiences → sellingPointCandidates → materialEvidence → complianceRisks → hammer → directions → recommendation → copy → materials → visualHandoff → layout → uncertainties`
+别因精简漏掉未经证实的承诺、适配关系和售卖范围等风险。当轮说清哪些先别写、哪些需要确认。除非用户要求，不额外列保留项、备选稿、总结或邀请追问。
 
-策划时对人呈现的顺序是：`产品判断卡 → 主图主锤筛选 → 可选方向 → 推荐排序 → 推荐文案 → 视觉对接稿 → 简化草图`。
-
-- 结论短、具体、可扫读。
-- `diagnostics.brief` 只写决定状态的依据；需优化或风险时写具体缺口。
-- 问题必须附带明确动作，例如删什么、移到哪里、放大多少、哪一层文案保留。
-- 只输出真实需要处理的 2～4 个主要问题，不为了显得专业把所有维度都写成问题。
-- 草图是 1:1 沟通示意，不是最终上架图。模型只描述布局字段；渲染系统负责画面，不允许第二次模型重新解释业务判断。
+- 策划新图给一个能做的方向、所需素材和一张草图。没有原图就不做诊断表。
+- 单独改文案、只问局部或接着追问时，通常一两句答清楚，默认不重复表和图。对方要细节时再展开。明确说不要表或不要图时，分别省略对应内容。
+- 工具明确要求结构化输出时，保留约定字段、顺序和数量，字段里的话也要简短自然。只交付约定格式，不额外拼接聊天内容。
 
 ## Load References
 
@@ -120,7 +114,7 @@ Before a final answer:
 
 - Read `references/search-main-image-rules.md` when an edge case needs detailed reasoning, such as copy hierarchy, mounted-host props, callouts, multi-function products, or third-party-brand compliance.
 - Read `references/brand-profiles.md` for the current brand and relevant product type only.
-- Read `references/output-templates.md` for Agent-facing report formatting and visual handoff. The Runtime Decision Standard remains authoritative.
+- Read the relevant examples in `references/output-templates.md` for conversational replies, requested reports or sketches. The Runtime Decision Standard remains authoritative.
 
 ## Agent Workflow
 
@@ -128,12 +122,14 @@ Before a final answer:
 2. Inspect image/material first.
 3. Apply the Runtime Decision Standard.
 4. Load only the relevant reference sections; do not read unrelated brands or task templates.
-5. If key information is missing, proceed with labeled assumptions and ask at most three questions only when answers would materially change the judgment.
-6. Use concise Chinese operating language for Chinese ecommerce work. Apply the `stop-slop` style.
-7. Give one recommended overall revision and one sketch by default. For an existing image, preserve useful original background and composition; use a plain wireframe mainly for new planning or heavy rebuilds.
+5. If information is missing, state only consequential uncertainties. Ask at most three questions when the answers would materially change the judgment.
+6. 按第 7 节写完后，读一遍再发。保留美工能照做的改法和必要风险，删掉不用动的细节、重复理由和旧文案清单。核对所有上图文字有依据。
 
-## Output Style
+## Structured integrations
 
-Write like an experienced ecommerce operator speaking to a designer. Avoid generic advice such as “突出卖点”“优化构图”“提升高级感”. Replace it with concrete actions and reasons.
+When an integration requests the existing structured contract, use these orders:
 
-The tool or Agent may structure the response differently, but must not change the Runtime Decision Standard, invent unsupported claims, or hide a second business judgment behind formatting repair.
+- Review: `summary → diagnostics → keep → issues → actions → copy → sellingPoints → direction → layout`
+- Planning: `readiness → productCard → audiences → sellingPointCandidates → materialEvidence → complianceRisks → hammer → directions → recommendation → copy → materials → visualHandoff → layout → uncertainties`
+
+Keep `diagnostics.brief` to the evidence for the status. Supply A/B copy and one layout based on A for this contract. The renderer uses the layout fields without reinterpreting the judgment.
